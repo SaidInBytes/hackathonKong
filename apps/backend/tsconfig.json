@@ -1,0 +1,45 @@
+{
+  "extends": "@repo/typescript-config/base.json",
+  "compilerOptions": {
+    "baseUrl": "./src",
+    "outDir": "dist",
+    "jsx": "react",
+    "tsBuildInfoFile": "tsconfig.tsbuildinfo",
+    "paths": {
+      "@controllers/*": [
+        "controllers/*"
+      ],
+      "@services/*": [
+        "services/*"
+      ],
+      "@db/*": [
+        "db/*"
+      ],
+      "@db": [
+        "db/index.ts"
+      ],
+      "@repos/*": [
+        "repositories/*"
+      ],
+      "@routes/*": [
+        "routes/*"
+      ],
+      "@utils": [
+        "utils/index.ts"
+      ],
+      "@data/*": [
+        "data/*"
+      ]
+    }
+  },
+  "include": [
+    "src"
+  ],
+  "exclude": [
+    "dist",
+    "build"
+  ],
+  "ts-node": {
+    "swc": true
+  }
+}

@@ -1,0 +1,1 @@
+ALTER TABLE `chats` RENAME COLUMN "ticket_id" TO "ticket_key";

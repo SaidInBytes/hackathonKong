@@ -1,0 +1,1 @@
+ALTER TABLE `chats` ALTER COLUMN "suggested_articles" TO "suggested_articles" text DEFAULT '';

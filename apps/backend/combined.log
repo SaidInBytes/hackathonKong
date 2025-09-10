@@ -1,0 +1,1349 @@
+[2025-04-22 19:06:41] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 19:06:55] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 19:07:54] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 19:08:05] [32minfo[39m: [getChatsForUser] Fetching chats for user: {
+  "0": "0",
+  "1": "1",
+  "2": "9",
+  "3": "6",
+  "4": "5",
+  "5": "a",
+  "6": "3",
+  "7": "4",
+  "8": "-",
+  "9": "7",
+  "10": "9",
+  "11": "d",
+  "12": "f",
+  "13": "-",
+  "14": "7",
+  "15": "7",
+  "16": "b",
+  "17": "e",
+  "18": "-",
+  "19": "a",
+  "20": "1",
+  "21": "a",
+  "22": "a",
+  "23": "-",
+  "24": "3",
+  "25": "9",
+  "26": "3",
+  "27": "a",
+  "28": "a",
+  "29": "8",
+  "30": "d",
+  "31": "b",
+  "32": "a",
+  "33": "e",
+  "34": "c",
+  "35": "2"
+}
+[2025-04-22 19:08:05] [32minfo[39m: [getChatsForUser] Fetching chats for user: {
+  "0": "0",
+  "1": "1",
+  "2": "9",
+  "3": "6",
+  "4": "5",
+  "5": "a",
+  "6": "3",
+  "7": "4",
+  "8": "-",
+  "9": "7",
+  "10": "9",
+  "11": "d",
+  "12": "f",
+  "13": "-",
+  "14": "7",
+  "15": "7",
+  "16": "b",
+  "17": "e",
+  "18": "-",
+  "19": "a",
+  "20": "1",
+  "21": "a",
+  "22": "a",
+  "23": "-",
+  "24": "3",
+  "25": "9",
+  "26": "3",
+  "27": "a",
+  "28": "a",
+  "29": "8",
+  "30": "d",
+  "31": "b",
+  "32": "a",
+  "33": "e",
+  "34": "c",
+  "35": "2"
+}
+[2025-04-22 19:08:06] [32minfo[39m: [getChatsForUser] Fetching chats for user: {
+  "0": "0",
+  "1": "1",
+  "2": "9",
+  "3": "6",
+  "4": "5",
+  "5": "a",
+  "6": "3",
+  "7": "4",
+  "8": "-",
+  "9": "7",
+  "10": "9",
+  "11": "d",
+  "12": "f",
+  "13": "-",
+  "14": "7",
+  "15": "7",
+  "16": "b",
+  "17": "e",
+  "18": "-",
+  "19": "a",
+  "20": "1",
+  "21": "a",
+  "22": "a",
+  "23": "-",
+  "24": "3",
+  "25": "9",
+  "26": "3",
+  "27": "a",
+  "28": "a",
+  "29": "8",
+  "30": "d",
+  "31": "b",
+  "32": "a",
+  "33": "e",
+  "34": "c",
+  "35": "2"
+}
+[2025-04-22 19:08:06] [32minfo[39m: [getChatsForUser] Fetching chats for user: {
+  "0": "0",
+  "1": "1",
+  "2": "9",
+  "3": "6",
+  "4": "5",
+  "5": "a",
+  "6": "3",
+  "7": "4",
+  "8": "-",
+  "9": "7",
+  "10": "9",
+  "11": "d",
+  "12": "f",
+  "13": "-",
+  "14": "7",
+  "15": "7",
+  "16": "b",
+  "17": "e",
+  "18": "-",
+  "19": "a",
+  "20": "1",
+  "21": "a",
+  "22": "a",
+  "23": "-",
+  "24": "3",
+  "25": "9",
+  "26": "3",
+  "27": "a",
+  "28": "a",
+  "29": "8",
+  "30": "d",
+  "31": "b",
+  "32": "a",
+  "33": "e",
+  "34": "c",
+  "35": "2"
+}
+[2025-04-22 19:08:08] [32minfo[39m: [CreateChat] Generating AI-based metadata for chat...
+[2025-04-22 19:08:09] [32minfo[39m: [CreateChat] AI metadata generated: {
+  "title": "Test Issue",
+  "description": "User reported a test issue, no further details provided.",
+  "ticketStatus": "In Progress"
+}
+[2025-04-22 19:08:09] [32minfo[39m: [CreateChat] Creating JSM ticket...
+[2025-04-22 19:08:09] [31merror[39m: [CreateChat] Error during chat creation: Failed to create request: Bad Request {
+  "stack": "Error: Failed to create request: Bad Request\n    at Object.createCustomerRequest (/Users/alex/projects/hackathon/kong-hackathon/apps/backend/src/services/jsm.service.ts:37:22)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at createChat (/Users/alex/projects/hackathon/kong-hackathon/apps/backend/src/controllers/chat.controller.ts:27:27)"
+}
+[2025-04-22 19:09:19] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 19:09:21] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 19:23:42] [32minfo[39m: [getChatsForUser] Fetching chats for user: {
+  "0": "0",
+  "1": "1",
+  "2": "9",
+  "3": "6",
+  "4": "5",
+  "5": "a",
+  "6": "3",
+  "7": "4",
+  "8": "-",
+  "9": "7",
+  "10": "9",
+  "11": "d",
+  "12": "f",
+  "13": "-",
+  "14": "7",
+  "15": "7",
+  "16": "b",
+  "17": "e",
+  "18": "-",
+  "19": "a",
+  "20": "1",
+  "21": "a",
+  "22": "a",
+  "23": "-",
+  "24": "3",
+  "25": "9",
+  "26": "3",
+  "27": "a",
+  "28": "a",
+  "29": "8",
+  "30": "d",
+  "31": "b",
+  "32": "a",
+  "33": "e",
+  "34": "c",
+  "35": "2"
+}
+[2025-04-22 19:23:43] [32minfo[39m: [getChatsForUser] Fetching chats for user: {
+  "0": "0",
+  "1": "1",
+  "2": "9",
+  "3": "6",
+  "4": "5",
+  "5": "a",
+  "6": "3",
+  "7": "4",
+  "8": "-",
+  "9": "7",
+  "10": "9",
+  "11": "d",
+  "12": "f",
+  "13": "-",
+  "14": "7",
+  "15": "7",
+  "16": "b",
+  "17": "e",
+  "18": "-",
+  "19": "a",
+  "20": "1",
+  "21": "a",
+  "22": "a",
+  "23": "-",
+  "24": "3",
+  "25": "9",
+  "26": "3",
+  "27": "a",
+  "28": "a",
+  "29": "8",
+  "30": "d",
+  "31": "b",
+  "32": "a",
+  "33": "e",
+  "34": "c",
+  "35": "2"
+}
+[2025-04-22 19:32:53] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 19:33:12] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 19:33:26] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 19:33:50] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 19:35:19] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 19:35:29] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 19:35:35] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 19:35:36] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 19:35:40] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 19:35:41] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 19:36:07] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 19:36:08] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 19:36:34] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 19:36:47] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 19:36:49] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 19:36:53] [32minfo[39m: [getChatsForUser] Fetching chats for user: {
+  "0": "0",
+  "1": "1",
+  "2": "9",
+  "3": "6",
+  "4": "5",
+  "5": "a",
+  "6": "3",
+  "7": "4",
+  "8": "-",
+  "9": "7",
+  "10": "9",
+  "11": "d",
+  "12": "f",
+  "13": "-",
+  "14": "7",
+  "15": "7",
+  "16": "b",
+  "17": "e",
+  "18": "-",
+  "19": "a",
+  "20": "1",
+  "21": "a",
+  "22": "a",
+  "23": "-",
+  "24": "3",
+  "25": "9",
+  "26": "3",
+  "27": "a",
+  "28": "a",
+  "29": "8",
+  "30": "d",
+  "31": "b",
+  "32": "a",
+  "33": "e",
+  "34": "c",
+  "35": "2"
+}
+[2025-04-22 19:36:54] [32minfo[39m: [getChatsForUser] Fetching chats for user: {
+  "0": "0",
+  "1": "1",
+  "2": "9",
+  "3": "6",
+  "4": "5",
+  "5": "a",
+  "6": "3",
+  "7": "4",
+  "8": "-",
+  "9": "7",
+  "10": "9",
+  "11": "d",
+  "12": "f",
+  "13": "-",
+  "14": "7",
+  "15": "7",
+  "16": "b",
+  "17": "e",
+  "18": "-",
+  "19": "a",
+  "20": "1",
+  "21": "a",
+  "22": "a",
+  "23": "-",
+  "24": "3",
+  "25": "9",
+  "26": "3",
+  "27": "a",
+  "28": "a",
+  "29": "8",
+  "30": "d",
+  "31": "b",
+  "32": "a",
+  "33": "e",
+  "34": "c",
+  "35": "2"
+}
+[2025-04-22 19:37:02] [32minfo[39m: [CreateChat] Running AI + JSM processing...
+[2025-04-22 19:37:02] [32minfo[39m: [AI] Generated ticket title: VPN Connection Issue
+[2025-04-22 19:37:02] [32minfo[39m: [AI] Classification reason: The user reported a system problem with their VPN not working.
+[2025-04-22 19:37:04] [32minfo[39m: [CreateChat] Creating chat...
+[2025-04-22 19:37:04] [32minfo[39m: [createChatWithMessages] Starting chat creation with data: {
+  "title": "VPN Connection Issue",
+  "ticketId": "10001",
+  "ticketStatus": "Open",
+  "ticketUrl": "https://support-overview.atlassian.net/jira/servicedesk/customer/portal/1/BSM-2",
+  "userId": "01965a34-79df-77be-a1aa-393aa8dbaec2"
+}
+[2025-04-22 19:37:04] [32minfo[39m: [createChatWithMessages] Inserting new chat into database...
+[2025-04-22 19:37:04] [32minfo[39m: [createChatWithMessages] Chat created with ID: {
+  "0": "0",
+  "1": "1",
+  "2": "9",
+  "3": "6",
+  "4": "5",
+  "5": "e",
+  "6": "9",
+  "7": "3",
+  "8": "-",
+  "9": "2",
+  "10": "9",
+  "11": "2",
+  "12": "7",
+  "13": "-",
+  "14": "7",
+  "15": "a",
+  "16": "d",
+  "17": "f",
+  "18": "-",
+  "19": "9",
+  "20": "b",
+  "21": "d",
+  "22": "8",
+  "23": "-",
+  "24": "e",
+  "25": "2",
+  "26": "1",
+  "27": "6",
+  "28": "7",
+  "29": "0",
+  "30": "1",
+  "31": "b",
+  "32": "6",
+  "33": "2",
+  "34": "b",
+  "35": "9"
+}
+[2025-04-22 19:37:04] [32minfo[39m: [createChatWithMessages] Formatting messages for insertion...
+[2025-04-22 19:37:04] [32minfo[39m: [createChatWithMessages] Inserting messages into the database...
+[2025-04-22 19:37:05] [32minfo[39m: [createChatWithMessages] Messages inserted successfully.
+[2025-04-22 19:37:05] [32minfo[39m: [createChatWithMessages] Returning created chat with messages.
+[2025-04-22 19:37:05] [32minfo[39m: [CreateChat] Chat created successfully with ID: {
+  "0": "0",
+  "1": "1",
+  "2": "9",
+  "3": "6",
+  "4": "5",
+  "5": "e",
+  "6": "9",
+  "7": "3",
+  "8": "-",
+  "9": "2",
+  "10": "9",
+  "11": "2",
+  "12": "7",
+  "13": "-",
+  "14": "7",
+  "15": "a",
+  "16": "d",
+  "17": "f",
+  "18": "-",
+  "19": "9",
+  "20": "b",
+  "21": "d",
+  "22": "8",
+  "23": "-",
+  "24": "e",
+  "25": "2",
+  "26": "1",
+  "27": "6",
+  "28": "7",
+  "29": "0",
+  "30": "1",
+  "31": "b",
+  "32": "6",
+  "33": "2",
+  "34": "b",
+  "35": "9"
+}
+[2025-04-22 19:38:42] [32minfo[39m: [getChatsForUser] Fetching chats for user: {
+  "0": "0",
+  "1": "1",
+  "2": "9",
+  "3": "6",
+  "4": "5",
+  "5": "a",
+  "6": "3",
+  "7": "4",
+  "8": "-",
+  "9": "7",
+  "10": "9",
+  "11": "d",
+  "12": "f",
+  "13": "-",
+  "14": "7",
+  "15": "7",
+  "16": "b",
+  "17": "e",
+  "18": "-",
+  "19": "a",
+  "20": "1",
+  "21": "a",
+  "22": "a",
+  "23": "-",
+  "24": "3",
+  "25": "9",
+  "26": "3",
+  "27": "a",
+  "28": "a",
+  "29": "8",
+  "30": "d",
+  "31": "b",
+  "32": "a",
+  "33": "e",
+  "34": "c",
+  "35": "2"
+}
+[2025-04-22 19:38:43] [32minfo[39m: [getChatsForUser] Fetching chats for user: {
+  "0": "0",
+  "1": "1",
+  "2": "9",
+  "3": "6",
+  "4": "5",
+  "5": "a",
+  "6": "3",
+  "7": "4",
+  "8": "-",
+  "9": "7",
+  "10": "9",
+  "11": "d",
+  "12": "f",
+  "13": "-",
+  "14": "7",
+  "15": "7",
+  "16": "b",
+  "17": "e",
+  "18": "-",
+  "19": "a",
+  "20": "1",
+  "21": "a",
+  "22": "a",
+  "23": "-",
+  "24": "3",
+  "25": "9",
+  "26": "3",
+  "27": "a",
+  "28": "a",
+  "29": "8",
+  "30": "d",
+  "31": "b",
+  "32": "a",
+  "33": "e",
+  "34": "c",
+  "35": "2"
+}
+[2025-04-22 19:39:24] [32minfo[39m: [CreateChat] Running AI + JSM processing...
+[2025-04-22 19:39:25] [32minfo[39m: [AI] Generated ticket title: Access Denied to Teams
+[2025-04-22 19:39:25] [32minfo[39m: [AI] Classification reason: The user is experiencing a general IT problem with accessing Teams, indicating a need for assistance with a specific IT issue.
+[2025-04-22 19:39:27] [32minfo[39m: [CreateChat] Creating chat...
+[2025-04-22 19:39:27] [32minfo[39m: [createChatWithMessages] Starting chat creation with data: {
+  "title": "Access Denied to Teams",
+  "ticketId": "10002",
+  "ticketStatus": "Waiting for support",
+  "ticketUrl": "https://support-overview.atlassian.net/jira/servicedesk/customer/portal/1/BSM-3",
+  "userId": "01965a34-79df-77be-a1aa-393aa8dbaec2"
+}
+[2025-04-22 19:39:27] [32minfo[39m: [createChatWithMessages] Inserting new chat into database...
+[2025-04-22 19:39:27] [32minfo[39m: [createChatWithMessages] Chat created with ID: {
+  "0": "0",
+  "1": "1",
+  "2": "9",
+  "3": "6",
+  "4": "5",
+  "5": "e",
+  "6": "9",
+  "7": "5",
+  "8": "-",
+  "9": "5",
+  "10": "6",
+  "11": "6",
+  "12": "2",
+  "13": "-",
+  "14": "7",
+  "15": "1",
+  "16": "6",
+  "17": "8",
+  "18": "-",
+  "19": "9",
+  "20": "5",
+  "21": "a",
+  "22": "e",
+  "23": "-",
+  "24": "2",
+  "25": "1",
+  "26": "6",
+  "27": "a",
+  "28": "0",
+  "29": "2",
+  "30": "1",
+  "31": "6",
+  "32": "6",
+  "33": "8",
+  "34": "0",
+  "35": "c"
+}
+[2025-04-22 19:39:27] [32minfo[39m: [createChatWithMessages] Formatting messages for insertion...
+[2025-04-22 19:39:27] [32minfo[39m: [createChatWithMessages] Inserting messages into the database...
+[2025-04-22 19:39:27] [32minfo[39m: [createChatWithMessages] Messages inserted successfully.
+[2025-04-22 19:39:27] [32minfo[39m: [createChatWithMessages] Returning created chat with messages.
+[2025-04-22 19:39:27] [32minfo[39m: [CreateChat] Chat created successfully with ID: {
+  "0": "0",
+  "1": "1",
+  "2": "9",
+  "3": "6",
+  "4": "5",
+  "5": "e",
+  "6": "9",
+  "7": "5",
+  "8": "-",
+  "9": "5",
+  "10": "6",
+  "11": "6",
+  "12": "2",
+  "13": "-",
+  "14": "7",
+  "15": "1",
+  "16": "6",
+  "17": "8",
+  "18": "-",
+  "19": "9",
+  "20": "5",
+  "21": "a",
+  "22": "e",
+  "23": "-",
+  "24": "2",
+  "25": "1",
+  "26": "6",
+  "27": "a",
+  "28": "0",
+  "29": "2",
+  "30": "1",
+  "31": "6",
+  "32": "6",
+  "33": "8",
+  "34": "0",
+  "35": "c"
+}
+[2025-04-22 19:46:34] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 19:48:49] [32minfo[39m: [getChatsForUser] Fetching chats for user: {
+  "0": "0",
+  "1": "1",
+  "2": "9",
+  "3": "6",
+  "4": "5",
+  "5": "a",
+  "6": "3",
+  "7": "4",
+  "8": "-",
+  "9": "7",
+  "10": "9",
+  "11": "d",
+  "12": "f",
+  "13": "-",
+  "14": "7",
+  "15": "7",
+  "16": "b",
+  "17": "e",
+  "18": "-",
+  "19": "a",
+  "20": "1",
+  "21": "a",
+  "22": "a",
+  "23": "-",
+  "24": "3",
+  "25": "9",
+  "26": "3",
+  "27": "a",
+  "28": "a",
+  "29": "8",
+  "30": "d",
+  "31": "b",
+  "32": "a",
+  "33": "e",
+  "34": "c",
+  "35": "2"
+}
+[2025-04-22 19:48:51] [32minfo[39m: [getChatsForUser] Fetching chats for user: {
+  "0": "0",
+  "1": "1",
+  "2": "9",
+  "3": "6",
+  "4": "5",
+  "5": "a",
+  "6": "3",
+  "7": "4",
+  "8": "-",
+  "9": "7",
+  "10": "9",
+  "11": "d",
+  "12": "f",
+  "13": "-",
+  "14": "7",
+  "15": "7",
+  "16": "b",
+  "17": "e",
+  "18": "-",
+  "19": "a",
+  "20": "1",
+  "21": "a",
+  "22": "a",
+  "23": "-",
+  "24": "3",
+  "25": "9",
+  "26": "3",
+  "27": "a",
+  "28": "a",
+  "29": "8",
+  "30": "d",
+  "31": "b",
+  "32": "a",
+  "33": "e",
+  "34": "c",
+  "35": "2"
+}
+[2025-04-22 19:49:11] [32minfo[39m: [CreateChat] Running AI + JSM processing...
+[2025-04-22 19:49:11] [32minfo[39m: [AI] Generated ticket title: VPN Issue
+[2025-04-22 19:49:11] [32minfo[39m: [AI] Classification reason: The user needs assistance with a general IT problem, specifically with their VPN.
+[2025-04-22 19:49:13] [32minfo[39m: [CreateChat] Creating chat...
+[2025-04-22 19:49:13] [32minfo[39m: [createChatWithMessages] Starting chat creation with data: {
+  "title": "VPN Issue",
+  "ticketId": "10003",
+  "ticketStatus": "Waiting for support",
+  "ticketUrl": "https://support-overview.atlassian.net/jira/servicedesk/customer/portal/1/BSM-4",
+  "userId": "01965a34-79df-77be-a1aa-393aa8dbaec2"
+}
+[2025-04-22 19:49:13] [32minfo[39m: [createChatWithMessages] Inserting new chat into database...
+[2025-04-22 19:49:13] [32minfo[39m: [createChatWithMessages] Chat created with ID: {
+  "0": "0",
+  "1": "1",
+  "2": "9",
+  "3": "6",
+  "4": "5",
+  "5": "e",
+  "6": "9",
+  "7": "e",
+  "8": "-",
+  "9": "4",
+  "10": "7",
+  "11": "5",
+  "12": "c",
+  "13": "-",
+  "14": "7",
+  "15": "e",
+  "16": "1",
+  "17": "5",
+  "18": "-",
+  "19": "9",
+  "20": "0",
+  "21": "c",
+  "22": "7",
+  "23": "-",
+  "24": "e",
+  "25": "2",
+  "26": "0",
+  "27": "7",
+  "28": "3",
+  "29": "6",
+  "30": "e",
+  "31": "a",
+  "32": "2",
+  "33": "1",
+  "34": "7",
+  "35": "a"
+}
+[2025-04-22 19:49:13] [32minfo[39m: [createChatWithMessages] Formatting messages for insertion...
+[2025-04-22 19:49:13] [32minfo[39m: [createChatWithMessages] Inserting messages into the database...
+[2025-04-22 19:49:13] [32minfo[39m: [createChatWithMessages] Messages inserted successfully.
+[2025-04-22 19:49:13] [32minfo[39m: [createChatWithMessages] Returning created chat with messages.
+[2025-04-22 19:49:13] [32minfo[39m: [CreateChat] Chat created successfully with ID: {
+  "0": "0",
+  "1": "1",
+  "2": "9",
+  "3": "6",
+  "4": "5",
+  "5": "e",
+  "6": "9",
+  "7": "e",
+  "8": "-",
+  "9": "4",
+  "10": "7",
+  "11": "5",
+  "12": "c",
+  "13": "-",
+  "14": "7",
+  "15": "e",
+  "16": "1",
+  "17": "5",
+  "18": "-",
+  "19": "9",
+  "20": "0",
+  "21": "c",
+  "22": "7",
+  "23": "-",
+  "24": "e",
+  "25": "2",
+  "26": "0",
+  "27": "7",
+  "28": "3",
+  "29": "6",
+  "30": "e",
+  "31": "a",
+  "32": "2",
+  "33": "1",
+  "34": "7",
+  "35": "a"
+}
+[2025-04-22 19:53:33] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 19:53:37] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 19:53:45] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 19:53:52] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 19:54:03] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 19:57:51] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 20:00:05] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 20:00:08] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 20:00:57] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 20:01:34] [32minfo[39m: [getChatsForUser] Fetching chats for user: {
+  "0": "0",
+  "1": "1",
+  "2": "9",
+  "3": "6",
+  "4": "5",
+  "5": "a",
+  "6": "3",
+  "7": "4",
+  "8": "-",
+  "9": "7",
+  "10": "9",
+  "11": "d",
+  "12": "f",
+  "13": "-",
+  "14": "7",
+  "15": "7",
+  "16": "b",
+  "17": "e",
+  "18": "-",
+  "19": "a",
+  "20": "1",
+  "21": "a",
+  "22": "a",
+  "23": "-",
+  "24": "3",
+  "25": "9",
+  "26": "3",
+  "27": "a",
+  "28": "a",
+  "29": "8",
+  "30": "d",
+  "31": "b",
+  "32": "a",
+  "33": "e",
+  "34": "c",
+  "35": "2"
+}
+[2025-04-22 20:01:35] [32minfo[39m: [getChatsForUser] Fetching chats for user: {
+  "0": "0",
+  "1": "1",
+  "2": "9",
+  "3": "6",
+  "4": "5",
+  "5": "a",
+  "6": "3",
+  "7": "4",
+  "8": "-",
+  "9": "7",
+  "10": "9",
+  "11": "d",
+  "12": "f",
+  "13": "-",
+  "14": "7",
+  "15": "7",
+  "16": "b",
+  "17": "e",
+  "18": "-",
+  "19": "a",
+  "20": "1",
+  "21": "a",
+  "22": "a",
+  "23": "-",
+  "24": "3",
+  "25": "9",
+  "26": "3",
+  "27": "a",
+  "28": "a",
+  "29": "8",
+  "30": "d",
+  "31": "b",
+  "32": "a",
+  "33": "e",
+  "34": "c",
+  "35": "2"
+}
+[2025-04-22 20:01:45] [32minfo[39m: [CreateChat] Running AI + JSM processing...
+[2025-04-22 20:01:46] [32minfo[39m: [AI] Generated ticket title: Vacation Information Inquiry
+[2025-04-22 20:01:46] [32minfo[39m: [AI] Classification reason: The user is seeking general information or assistance, which aligns with getting IT help for general IT problems and questions.
+[2025-04-22 20:01:46] [32minfo[39m: [JIRA] Creating customer request - ServiceDesk ID: 1, RequestType ID: 1, Summary: Vacation Information Inquiry
+[2025-04-22 20:01:47] [32minfo[39m: [JIRA] Successfully created request - Response: {"_expands":["participant","status","sla","requestType","serviceDesk","attachment","action","comment"],"issueId":"10004","issueKey":"BSM-5","summary":"Vacation Information Inquiry","requestTypeId":"1","serviceDeskId":"1","createdDate":{"iso8601":"2025-04-22T20:01:46+0200","jira":"2025-04-22T20:01:46.749+0200","friendly":"Today 8:01 PM","epochMillis":1745344906749},"reporter":{"accountId":"62c046f5fa171a27239f7c34","emailAddress":"alexander99eklund@gmail.com","displayName":"Alexander Eklund","active":true,"timeZone":"Europe/Stockholm","_links":{"jiraRest":"https://support-overview.atlassian.net/rest/api/2/user?accountId=62c046f5fa171a27239f7c34","avatarUrls":{"48x48":"https://secure.gravatar.com/avatar/a5ed39de1833dbf8ef733b7e05785458?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FAE-2.png","24x24":"https://secure.gravatar.com/avatar/a5ed39de1833dbf8ef733b7e05785458?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FAE-2.png","16x16":"https://secure.gravatar.com/avatar/a5ed39de1833dbf8ef733b7e05785458?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FAE-2.png","32x32":"https://secure.gravatar.com/avatar/a5ed39de1833dbf8ef733b7e05785458?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FAE-2.png"},"self":"https://support-overview.atlassian.net/rest/api/2/user?accountId=62c046f5fa171a27239f7c34"}},"requestFieldValues":[{"fieldId":"summary","label":"Summary","value":"Vacation Information Inquiry"},{"fieldId":"description","label":"Description","value":"The user is seeking information on where to go for vacation-related queries and requires guidance on available resources.","renderedValue":{"html":"<p>The user is seeking information on where to go for vacation-related queries and requires guidance on available resources.</p>"}},{"fieldId":"attachment","label":"Attachment","value":[]}],"currentStatus":{"status":"Waiting for support","statusCategory":"INDETERMINATE","statusDate":{"iso8601":"2025-04-22T20:01:46+0200","jira":"2025-04-22T20:01:46.749+0200","friendly":"Today 8:01 PM","epochMillis":1745344906749}},"_links":{"jiraRest":"https://support-overview.atlassian.net/rest/api/2/issue/10004","web":"https://support-overview.atlassian.net/servicedesk/customer/portal/1/BSM-5","agent":"https://support-overview.atlassian.net/browse/BSM-5","self":"https://support-overview.atlassian.net/rest/servicedeskapi/request/10004"}}
+[2025-04-22 20:01:47] [32minfo[39m: [CreateChat] Creating chat...
+[2025-04-22 20:01:47] [32minfo[39m: [createChatWithMessages] Starting chat creation with data: {
+  "title": "Vacation Information Inquiry",
+  "ticketId": "10004",
+  "ticketStatus": "Waiting for support",
+  "ticketUrl": "https://support-overview.atlassian.net/jira/servicedesk/customer/portal/1/BSM-5",
+  "userId": "01965a34-79df-77be-a1aa-393aa8dbaec2"
+}
+[2025-04-22 20:01:47] [32minfo[39m: [createChatWithMessages] Inserting new chat into database...
+[2025-04-22 20:01:47] [32minfo[39m: [createChatWithMessages] Chat created with ID: {
+  "0": "0",
+  "1": "1",
+  "2": "9",
+  "3": "6",
+  "4": "5",
+  "5": "e",
+  "6": "a",
+  "7": "9",
+  "8": "-",
+  "9": "c",
+  "10": "a",
+  "11": "8",
+  "12": "7",
+  "13": "-",
+  "14": "7",
+  "15": "6",
+  "16": "1",
+  "17": "8",
+  "18": "-",
+  "19": "9",
+  "20": "0",
+  "21": "c",
+  "22": "0",
+  "23": "-",
+  "24": "e",
+  "25": "d",
+  "26": "6",
+  "27": "1",
+  "28": "d",
+  "29": "c",
+  "30": "a",
+  "31": "2",
+  "32": "a",
+  "33": "6",
+  "34": "d",
+  "35": "d"
+}
+[2025-04-22 20:01:47] [32minfo[39m: [createChatWithMessages] Formatting messages for insertion...
+[2025-04-22 20:01:47] [32minfo[39m: [createChatWithMessages] Inserting messages into the database...
+[2025-04-22 20:01:48] [32minfo[39m: [createChatWithMessages] Messages inserted successfully.
+[2025-04-22 20:01:48] [32minfo[39m: [createChatWithMessages] Returning created chat with messages.
+[2025-04-22 20:01:48] [32minfo[39m: [CreateChat] Chat created successfully with ID: {
+  "0": "0",
+  "1": "1",
+  "2": "9",
+  "3": "6",
+  "4": "5",
+  "5": "e",
+  "6": "a",
+  "7": "9",
+  "8": "-",
+  "9": "c",
+  "10": "a",
+  "11": "8",
+  "12": "7",
+  "13": "-",
+  "14": "7",
+  "15": "6",
+  "16": "1",
+  "17": "8",
+  "18": "-",
+  "19": "9",
+  "20": "0",
+  "21": "c",
+  "22": "0",
+  "23": "-",
+  "24": "e",
+  "25": "d",
+  "26": "6",
+  "27": "1",
+  "28": "d",
+  "29": "c",
+  "30": "a",
+  "31": "2",
+  "32": "a",
+  "33": "6",
+  "34": "d",
+  "35": "d"
+}
+[2025-04-22 20:02:07] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 20:03:11] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 20:06:46] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 20:07:40] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 20:07:45] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 20:07:52] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 20:07:55] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 20:09:15] [32minfo[39m: [getChatsForUser] Fetching chats for user: {
+  "0": "0",
+  "1": "1",
+  "2": "9",
+  "3": "6",
+  "4": "5",
+  "5": "a",
+  "6": "3",
+  "7": "4",
+  "8": "-",
+  "9": "7",
+  "10": "9",
+  "11": "d",
+  "12": "f",
+  "13": "-",
+  "14": "7",
+  "15": "7",
+  "16": "b",
+  "17": "e",
+  "18": "-",
+  "19": "a",
+  "20": "1",
+  "21": "a",
+  "22": "a",
+  "23": "-",
+  "24": "3",
+  "25": "9",
+  "26": "3",
+  "27": "a",
+  "28": "a",
+  "29": "8",
+  "30": "d",
+  "31": "b",
+  "32": "a",
+  "33": "e",
+  "34": "c",
+  "35": "2"
+}
+[2025-04-22 20:09:16] [32minfo[39m: [getChatsForUser] Fetching chats for user: {
+  "0": "0",
+  "1": "1",
+  "2": "9",
+  "3": "6",
+  "4": "5",
+  "5": "a",
+  "6": "3",
+  "7": "4",
+  "8": "-",
+  "9": "7",
+  "10": "9",
+  "11": "d",
+  "12": "f",
+  "13": "-",
+  "14": "7",
+  "15": "7",
+  "16": "b",
+  "17": "e",
+  "18": "-",
+  "19": "a",
+  "20": "1",
+  "21": "a",
+  "22": "a",
+  "23": "-",
+  "24": "3",
+  "25": "9",
+  "26": "3",
+  "27": "a",
+  "28": "a",
+  "29": "8",
+  "30": "d",
+  "31": "b",
+  "32": "a",
+  "33": "e",
+  "34": "c",
+  "35": "2"
+}
+[2025-04-22 20:10:48] [32minfo[39m: [getChatsForUser] Fetching chats for user: {
+  "0": "0",
+  "1": "1",
+  "2": "9",
+  "3": "6",
+  "4": "5",
+  "5": "a",
+  "6": "3",
+  "7": "4",
+  "8": "-",
+  "9": "7",
+  "10": "9",
+  "11": "d",
+  "12": "f",
+  "13": "-",
+  "14": "7",
+  "15": "7",
+  "16": "b",
+  "17": "e",
+  "18": "-",
+  "19": "a",
+  "20": "1",
+  "21": "a",
+  "22": "a",
+  "23": "-",
+  "24": "3",
+  "25": "9",
+  "26": "3",
+  "27": "a",
+  "28": "a",
+  "29": "8",
+  "30": "d",
+  "31": "b",
+  "32": "a",
+  "33": "e",
+  "34": "c",
+  "35": "2"
+}
+[2025-04-22 20:10:49] [32minfo[39m: [getChatsForUser] Fetching chats for user: {
+  "0": "0",
+  "1": "1",
+  "2": "9",
+  "3": "6",
+  "4": "5",
+  "5": "a",
+  "6": "3",
+  "7": "4",
+  "8": "-",
+  "9": "7",
+  "10": "9",
+  "11": "d",
+  "12": "f",
+  "13": "-",
+  "14": "7",
+  "15": "7",
+  "16": "b",
+  "17": "e",
+  "18": "-",
+  "19": "a",
+  "20": "1",
+  "21": "a",
+  "22": "a",
+  "23": "-",
+  "24": "3",
+  "25": "9",
+  "26": "3",
+  "27": "a",
+  "28": "a",
+  "29": "8",
+  "30": "d",
+  "31": "b",
+  "32": "a",
+  "33": "e",
+  "34": "c",
+  "35": "2"
+}
+[2025-04-22 20:11:10] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 20:11:48] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 20:11:59] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 20:12:00] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 20:12:27] [32minfo[39m: [CreateChat] Running AI + JSM processing...
+[2025-04-22 20:12:27] [32minfo[39m: [AI] Starting to process support chat.
+[2025-04-22 20:12:27] [32minfo[39m: [AI] Generating metadata and classification using AI models.
+[2025-04-22 20:12:28] [32minfo[39m: [AI] Generated ticket title: VPN Connection Issue
+[2025-04-22 20:12:28] [32minfo[39m: [AI] Classification reason: The user is reporting a VPN issue, which indicates a system problem that needs to be addressed.
+[2025-04-22 20:12:28] [32minfo[39m: [JIRA] Creating customer request for ServiceDesk ID: 1, RequestType ID: 6, Title: VPN Connection Issue
+[2025-04-22 20:12:28] [32minfo[39m: [JIRA] Creating customer request - ServiceDesk ID: 1, RequestType ID: 6, Summary: VPN Connection Issue
+[2025-04-22 20:12:29] [32minfo[39m: [JIRA] Successfully created request - Response: {"_expands":["participant","status","sla","requestType","serviceDesk","attachment","action","comment"],"issueId":"10005","issueKey":"BSM-6","summary":"VPN Connection Issue","requestTypeId":"6","serviceDeskId":"1","createdDate":{"iso8601":"2025-04-22T20:12:29+0200","jira":"2025-04-22T20:12:29.181+0200","friendly":"Today 8:12 PM","epochMillis":1745345549181},"reporter":{"accountId":"62c046f5fa171a27239f7c34","emailAddress":"alexander99eklund@gmail.com","displayName":"Alexander Eklund","active":true,"timeZone":"Europe/Stockholm","_links":{"jiraRest":"https://support-overview.atlassian.net/rest/api/2/user?accountId=62c046f5fa171a27239f7c34","avatarUrls":{"48x48":"https://secure.gravatar.com/avatar/a5ed39de1833dbf8ef733b7e05785458?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FAE-2.png","24x24":"https://secure.gravatar.com/avatar/a5ed39de1833dbf8ef733b7e05785458?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FAE-2.png","16x16":"https://secure.gravatar.com/avatar/a5ed39de1833dbf8ef733b7e05785458?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FAE-2.png","32x32":"https://secure.gravatar.com/avatar/a5ed39de1833dbf8ef733b7e05785458?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FAE-2.png"},"self":"https://support-overview.atlassian.net/rest/api/2/user?accountId=62c046f5fa171a27239f7c34"}},"requestFieldValues":[{"fieldId":"summary","label":"Summarize the problem","value":"VPN Connection Issue"},{"fieldId":"description","label":"Describe what happened and how it occurred","value":"The user is experiencing difficulties connecting to the VPN and has requested assistance to resolve the issue.","renderedValue":{"html":"<p>The user is experiencing difficulties connecting to the VPN and has requested assistance to resolve the issue.</p>"}},{"fieldId":"customfield_10060","label":"Affected services"},{"fieldId":"attachment","label":"Attachment","value":[]},{"fieldId":"customfield_10059","label":"How urgently does this need to be fixed?"},{"fieldId":"customfield_10004","label":"How big of an impact is the problem to you or the organization?"}],"currentStatus":{"status":"Open","statusCategory":"NEW","statusDate":{"iso8601":"2025-04-22T20:12:29+0200","jira":"2025-04-22T20:12:29.181+0200","friendly":"Today 8:12 PM","epochMillis":1745345549181}},"_links":{"jiraRest":"https://support-overview.atlassian.net/rest/api/2/issue/10005","web":"https://support-overview.atlassian.net/servicedesk/customer/portal/1/BSM-6","agent":"https://support-overview.atlassian.net/browse/BSM-6","self":"https://support-overview.atlassian.net/rest/servicedeskapi/request/10005"}}
+[2025-04-22 20:12:29] [32minfo[39m: [JIRA] Created ticket with Issue ID/Key: BSM-6
+[2025-04-22 20:12:30] [32minfo[39m: [JIRA] Ticket status: Open
+[2025-04-22 20:12:30] [32minfo[39m: [CreateChat] Creating chat...
+[2025-04-22 20:12:30] [32minfo[39m: [createChatWithMessages] Starting chat creation with data: {
+  "title": "VPN Connection Issue",
+  "ticketId": "10005",
+  "ticketStatus": "Open",
+  "ticketUrl": "https://support-overview.atlassian.net/jira/servicedesk/customer/portal/1/BSM-6",
+  "userId": "01965a34-79df-77be-a1aa-393aa8dbaec2"
+}
+[2025-04-22 20:12:30] [32minfo[39m: [createChatWithMessages] Inserting new chat into database...
+[2025-04-22 20:12:30] [32minfo[39m: [createChatWithMessages] Chat created with ID: {
+  "0": "0",
+  "1": "1",
+  "2": "9",
+  "3": "6",
+  "4": "5",
+  "5": "e",
+  "6": "b",
+  "7": "3",
+  "8": "-",
+  "9": "9",
+  "10": "8",
+  "11": "9",
+  "12": "9",
+  "13": "-",
+  "14": "7",
+  "15": "5",
+  "16": "0",
+  "17": "5",
+  "18": "-",
+  "19": "9",
+  "20": "a",
+  "21": "1",
+  "22": "f",
+  "23": "-",
+  "24": "c",
+  "25": "9",
+  "26": "9",
+  "27": "a",
+  "28": "b",
+  "29": "c",
+  "30": "d",
+  "31": "9",
+  "32": "8",
+  "33": "9",
+  "34": "a",
+  "35": "d"
+}
+[2025-04-22 20:12:30] [32minfo[39m: [createChatWithMessages] Formatting messages for insertion...
+[2025-04-22 20:12:30] [32minfo[39m: [createChatWithMessages] Inserting messages into the database...
+[2025-04-22 20:12:30] [32minfo[39m: [createChatWithMessages] Messages inserted successfully.
+[2025-04-22 20:12:30] [32minfo[39m: [createChatWithMessages] Returning created chat with messages.
+[2025-04-22 20:12:30] [32minfo[39m: [CreateChat] Chat created successfully with ID: 01965eb3-9899-7505-9a1f-c99abcd989ad
+[2025-04-22 20:13:20] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 20:13:43] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 20:13:47] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 20:16:32] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 20:18:25] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 20:18:25] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 20:20:29] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 20:20:29] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 20:22:13] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 20:22:15] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 20:22:17] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 20:22:17] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 20:22:21] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 20:22:21] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 20:22:28] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 20:22:28] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 20:23:15] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 20:23:15] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 20:24:10] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 20:24:10] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 20:24:13] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 20:24:14] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 20:26:38] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 20:26:38] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 20:26:50] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 20:26:50] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 20:32:30] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 20:32:30] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 20:33:49] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 20:33:51] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:09:52] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:10:15] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 22:10:15] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 22:10:19] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 22:10:19] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 22:11:38] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:11:53] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:11:59] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:19:47] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:20:19] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:20:40] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:22:54] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:23:41] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:24:23] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:24:38] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:25:05] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:25:24] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:26:36] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:29:05] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:29:23] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:29:33] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:29:40] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:29:48] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 22:29:49] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 22:29:51] [32minfo[39m: [PostMessage] Adding message to chat 01965ec8-5a79-7915-9746-28948e42ca2f
+[2025-04-22 22:29:52] [32minfo[39m: [addMessagesToChat] Saved 1 messages
+[2025-04-22 22:29:52] [32minfo[39m: [addMessagesToChat] Parsed messages: [{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"}]
+[2025-04-22 22:29:52] [32minfo[39m: [addMessageToChat] Updated messages: [{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"}]
+[2025-04-22 22:29:52] [32minfo[39m: [addMessageToChat] Updated chat: {"id":"01965ec8-5a79-7915-9746-28948e42ca2f","title":"Trouble Booking Vacation","ticketKey":"BSM-8","ticketStatus":"Open","ticketUrl":"https://support-overview.atlassian.net/servicedesk/customer/portal/1/BSM-8","userId":"01965a34-79df-77be-a1aa-393aa8dbaec2","createdAt":"2025-04-22T18:35:10.000Z","updatedAt":"2025-04-22T18:35:10.000Z","messages":[{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"}]}
+[2025-04-22 22:29:52] [32minfo[39m: [PostMessage] Running AI agent to determine response...
+[2025-04-22 22:29:52] [32minfo[39m: [AI] Generating agent response for chat ID: 01965ec8-5a79-7915-9746-28948e42ca2f
+[2025-04-22 22:29:53] [32minfo[39m: [AI] Generated agent reply: [object Object]
+[2025-04-22 22:29:53] [32minfo[39m: [PostMessage] AI assistant responding to chat 01965ec8-5a79-7915-9746-28948e42ca2f
+[2025-04-22 22:29:53] [32minfo[39m: [addMessagesToChat] Saved 1 messages
+[2025-04-22 22:29:53] [32minfo[39m: [addMessagesToChat] Parsed messages: [{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"}]
+[2025-04-22 22:29:53] [32minfo[39m: [addMessageToChat] Updated messages: [{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"},{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"}]
+[2025-04-22 22:29:53] [32minfo[39m: [addMessageToChat] Updated chat: {"id":"01965ec8-5a79-7915-9746-28948e42ca2f","title":"Trouble Booking Vacation","ticketKey":"BSM-8","ticketStatus":"Open","ticketUrl":"https://support-overview.atlassian.net/servicedesk/customer/portal/1/BSM-8","userId":"01965a34-79df-77be-a1aa-393aa8dbaec2","createdAt":"2025-04-22T18:35:10.000Z","updatedAt":"2025-04-22T18:35:10.000Z","messages":[{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"},{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"}]}
+[2025-04-22 22:30:27] [32minfo[39m: [PostMessage] Adding message to chat 01965ec8-5a79-7915-9746-28948e42ca2f
+[2025-04-22 22:30:27] [32minfo[39m: [addMessagesToChat] Saved 1 messages
+[2025-04-22 22:30:27] [32minfo[39m: [addMessagesToChat] Parsed messages: [{"id":"55","role":"user","content":"Is this working","createdAt":"2025-04-22T20:30:27.657Z"}]
+[2025-04-22 22:30:27] [32minfo[39m: [addMessageToChat] Updated messages: [{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"},{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"},{"id":"55","role":"user","content":"Is this working","createdAt":"2025-04-22T20:30:27.657Z"}]
+[2025-04-22 22:30:27] [32minfo[39m: [addMessageToChat] Updated chat: {"id":"01965ec8-5a79-7915-9746-28948e42ca2f","title":"Trouble Booking Vacation","ticketKey":"BSM-8","ticketStatus":"Open","ticketUrl":"https://support-overview.atlassian.net/servicedesk/customer/portal/1/BSM-8","userId":"01965a34-79df-77be-a1aa-393aa8dbaec2","createdAt":"2025-04-22T18:35:10.000Z","updatedAt":"2025-04-22T18:35:10.000Z","messages":[{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"},{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"},{"id":"55","role":"user","content":"Is this working","createdAt":"2025-04-22T20:30:27.657Z"}]}
+[2025-04-22 22:30:27] [32minfo[39m: [PostMessage] Running AI agent to determine response...
+[2025-04-22 22:30:27] [32minfo[39m: [AI] Generating agent response for chat ID: 01965ec8-5a79-7915-9746-28948e42ca2f
+[2025-04-22 22:30:28] [32minfo[39m: [AI] Generated agent reply: [object Object]
+[2025-04-22 22:30:28] [32minfo[39m: [PostMessage] AI assistant responding to chat 01965ec8-5a79-7915-9746-28948e42ca2f
+[2025-04-22 22:30:28] [32minfo[39m: [addMessagesToChat] Saved 1 messages
+[2025-04-22 22:30:28] [32minfo[39m: [addMessagesToChat] Parsed messages: [{"id":"56","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nTo confirm, you were trying to book something, and you're running into an issue. Can you please try one more thing for me? If you click on this link to our booking page [provide link], does it take you to the correct page, or are you still experiencing issues? If you're still having trouble, please let me know what you're seeing on your screen, and I'll do my best to help you troubleshoot. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:30:28.354Z"}]
+[2025-04-22 22:30:28] [32minfo[39m: [addMessageToChat] Updated messages: [{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"},{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"},{"id":"55","role":"user","content":"Is this working","createdAt":"2025-04-22T20:30:27.657Z"},{"id":"56","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nTo confirm, you were trying to book something, and you're running into an issue. Can you please try one more thing for me? If you click on this link to our booking page [provide link], does it take you to the correct page, or are you still experiencing issues? If you're still having trouble, please let me know what you're seeing on your screen, and I'll do my best to help you troubleshoot. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:30:28.354Z"}]
+[2025-04-22 22:30:28] [32minfo[39m: [addMessageToChat] Updated chat: {"id":"01965ec8-5a79-7915-9746-28948e42ca2f","title":"Trouble Booking Vacation","ticketKey":"BSM-8","ticketStatus":"Open","ticketUrl":"https://support-overview.atlassian.net/servicedesk/customer/portal/1/BSM-8","userId":"01965a34-79df-77be-a1aa-393aa8dbaec2","createdAt":"2025-04-22T18:35:10.000Z","updatedAt":"2025-04-22T18:35:10.000Z","messages":[{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"},{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"},{"id":"55","role":"user","content":"Is this working","createdAt":"2025-04-22T20:30:27.657Z"},{"id":"56","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nTo confirm, you were trying to book something, and you're running into an issue. Can you please try one more thing for me? If you click on this link to our booking page [provide link], does it take you to the correct page, or are you still experiencing issues? If you're still having trouble, please let me know what you're seeing on your screen, and I'll do my best to help you troubleshoot. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:30:28.354Z"}]}
+[2025-04-22 22:30:44] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:31:32] [32minfo[39m: [PostMessage] Adding message to chat 01965ec8-5a79-7915-9746-28948e42ca2f
+[2025-04-22 22:31:32] [32minfo[39m: [addMessagesToChat] Saved 1 messages
+[2025-04-22 22:31:32] [32minfo[39m: [addMessagesToChat] Parsed messages: [{"id":"57","role":"user","content":"Test","createdAt":"2025-04-22T20:31:32.669Z"}]
+[2025-04-22 22:31:32] [32minfo[39m: [addMessageToChat] Updated messages: [{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"},{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"},{"id":"55","role":"user","content":"Is this working","createdAt":"2025-04-22T20:30:27.657Z"},{"id":"56","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nTo confirm, you were trying to book something, and you're running into an issue. Can you please try one more thing for me? If you click on this link to our booking page [provide link], does it take you to the correct page, or are you still experiencing issues? If you're still having trouble, please let me know what you're seeing on your screen, and I'll do my best to help you troubleshoot. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:30:28.354Z"},{"id":"57","role":"user","content":"Test","createdAt":"2025-04-22T20:31:32.669Z"}]
+[2025-04-22 22:31:32] [32minfo[39m: [addMessageToChat] Updated chat: {"id":"01965ec8-5a79-7915-9746-28948e42ca2f","title":"Trouble Booking Vacation","ticketKey":"BSM-8","ticketStatus":"Open","ticketUrl":"https://support-overview.atlassian.net/servicedesk/customer/portal/1/BSM-8","userId":"01965a34-79df-77be-a1aa-393aa8dbaec2","createdAt":"2025-04-22T18:35:10.000Z","updatedAt":"2025-04-22T18:35:10.000Z","messages":[{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"},{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"},{"id":"55","role":"user","content":"Is this working","createdAt":"2025-04-22T20:30:27.657Z"},{"id":"56","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nTo confirm, you were trying to book something, and you're running into an issue. Can you please try one more thing for me? If you click on this link to our booking page [provide link], does it take you to the correct page, or are you still experiencing issues? If you're still having trouble, please let me know what you're seeing on your screen, and I'll do my best to help you troubleshoot. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:30:28.354Z"},{"id":"57","role":"user","content":"Test","createdAt":"2025-04-22T20:31:32.669Z"}]}
+[2025-04-22 22:31:32] [32minfo[39m: [PostMessage] Running AI agent to determine response...
+[2025-04-22 22:31:32] [32minfo[39m: [AI] Generating agent response for chat ID: 01965ec8-5a79-7915-9746-28948e42ca2f
+[2025-04-22 22:31:33] [32minfo[39m: [AI] Generated agent reply: [object Object]
+[2025-04-22 22:31:33] [32minfo[39m: [PostMessage] AI assistant responding to chat 01965ec8-5a79-7915-9746-28948e42ca2f
+[2025-04-22 22:31:33] [32minfo[39m: [addMessagesToChat] Saved 1 messages
+[2025-04-22 22:31:33] [32minfo[39m: [addMessagesToChat] Parsed messages: [{"id":"58","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's try something different. Instead of testing, can you please tell me what you're trying to book? Is it a flight, hotel, or something else? And what method are you using to try to book it (e.g. our website, mobile app, phone call)? The more information you can provide, the better I'll be able to understand your issue and help you find a solution. I'm here to listen and help you get your booking sorted out!","createdAt":"2025-04-22T20:31:33.756Z"}]
+[2025-04-22 22:31:33] [32minfo[39m: [addMessageToChat] Updated messages: [{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"},{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"},{"id":"55","role":"user","content":"Is this working","createdAt":"2025-04-22T20:30:27.657Z"},{"id":"56","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nTo confirm, you were trying to book something, and you're running into an issue. Can you please try one more thing for me? If you click on this link to our booking page [provide link], does it take you to the correct page, or are you still experiencing issues? If you're still having trouble, please let me know what you're seeing on your screen, and I'll do my best to help you troubleshoot. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:30:28.354Z"},{"id":"57","role":"user","content":"Test","createdAt":"2025-04-22T20:31:32.669Z"},{"id":"58","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's try something different. Instead of testing, can you please tell me what you're trying to book? Is it a flight, hotel, or something else? And what method are you using to try to book it (e.g. our website, mobile app, phone call)? The more information you can provide, the better I'll be able to understand your issue and help you find a solution. I'm here to listen and help you get your booking sorted out!","createdAt":"2025-04-22T20:31:33.756Z"}]
+[2025-04-22 22:31:33] [32minfo[39m: [addMessageToChat] Updated chat: {"id":"01965ec8-5a79-7915-9746-28948e42ca2f","title":"Trouble Booking Vacation","ticketKey":"BSM-8","ticketStatus":"Open","ticketUrl":"https://support-overview.atlassian.net/servicedesk/customer/portal/1/BSM-8","userId":"01965a34-79df-77be-a1aa-393aa8dbaec2","createdAt":"2025-04-22T18:35:10.000Z","updatedAt":"2025-04-22T18:35:10.000Z","messages":[{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"},{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"},{"id":"55","role":"user","content":"Is this working","createdAt":"2025-04-22T20:30:27.657Z"},{"id":"56","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nTo confirm, you were trying to book something, and you're running into an issue. Can you please try one more thing for me? If you click on this link to our booking page [provide link], does it take you to the correct page, or are you still experiencing issues? If you're still having trouble, please let me know what you're seeing on your screen, and I'll do my best to help you troubleshoot. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:30:28.354Z"},{"id":"57","role":"user","content":"Test","createdAt":"2025-04-22T20:31:32.669Z"},{"id":"58","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's try something different. Instead of testing, can you please tell me what you're trying to book? Is it a flight, hotel, or something else? And what method are you using to try to book it (e.g. our website, mobile app, phone call)? The more information you can provide, the better I'll be able to understand your issue and help you find a solution. I'm here to listen and help you get your booking sorted out!","createdAt":"2025-04-22T20:31:33.756Z"}]}
+[2025-04-22 22:32:16] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:32:27] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:32:28] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:32:32] [32minfo[39m: [PostMessage] Adding message to chat 01965ec8-5a79-7915-9746-28948e42ca2f
+[2025-04-22 22:32:33] [32minfo[39m: [addMessagesToChat] Saved 1 messages
+[2025-04-22 22:32:33] [32minfo[39m: [addMessagesToChat] Parsed messages: [{"id":"59","role":"user","content":"Test hello","createdAt":"2025-04-22T20:32:33.027Z"}]
+[2025-04-22 22:32:33] [32minfo[39m: [addMessageToChat] Updated messages: [{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"},{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"},{"id":"55","role":"user","content":"Is this working","createdAt":"2025-04-22T20:30:27.657Z"},{"id":"56","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nTo confirm, you were trying to book something, and you're running into an issue. Can you please try one more thing for me? If you click on this link to our booking page [provide link], does it take you to the correct page, or are you still experiencing issues? If you're still having trouble, please let me know what you're seeing on your screen, and I'll do my best to help you troubleshoot. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:30:28.354Z"},{"id":"57","role":"user","content":"Test","createdAt":"2025-04-22T20:31:32.669Z"},{"id":"58","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's try something different. Instead of testing, can you please tell me what you're trying to book? Is it a flight, hotel, or something else? And what method are you using to try to book it (e.g. our website, mobile app, phone call)? The more information you can provide, the better I'll be able to understand your issue and help you find a solution. I'm here to listen and help you get your booking sorted out!","createdAt":"2025-04-22T20:31:33.756Z"},{"id":"59","role":"user","content":"Test hello","createdAt":"2025-04-22T20:32:33.027Z"}]
+[2025-04-22 22:32:33] [32minfo[39m: [addMessageToChat] Updated chat: {"id":"01965ec8-5a79-7915-9746-28948e42ca2f","title":"Trouble Booking Vacation","ticketKey":"BSM-8","ticketStatus":"Open","ticketUrl":"https://support-overview.atlassian.net/servicedesk/customer/portal/1/BSM-8","userId":"01965a34-79df-77be-a1aa-393aa8dbaec2","createdAt":"2025-04-22T18:35:10.000Z","updatedAt":"2025-04-22T18:35:10.000Z","messages":[{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"},{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"},{"id":"55","role":"user","content":"Is this working","createdAt":"2025-04-22T20:30:27.657Z"},{"id":"56","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nTo confirm, you were trying to book something, and you're running into an issue. Can you please try one more thing for me? If you click on this link to our booking page [provide link], does it take you to the correct page, or are you still experiencing issues? If you're still having trouble, please let me know what you're seeing on your screen, and I'll do my best to help you troubleshoot. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:30:28.354Z"},{"id":"57","role":"user","content":"Test","createdAt":"2025-04-22T20:31:32.669Z"},{"id":"58","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's try something different. Instead of testing, can you please tell me what you're trying to book? Is it a flight, hotel, or something else? And what method are you using to try to book it (e.g. our website, mobile app, phone call)? The more information you can provide, the better I'll be able to understand your issue and help you find a solution. I'm here to listen and help you get your booking sorted out!","createdAt":"2025-04-22T20:31:33.756Z"},{"id":"59","role":"user","content":"Test hello","createdAt":"2025-04-22T20:32:33.027Z"}]}
+[2025-04-22 22:32:33] [32minfo[39m: [PostMessage] Running AI agent to determine response...
+[2025-04-22 22:32:33] [32minfo[39m: [AI] Generating agent response for chat ID: 01965ec8-5a79-7915-9746-28948e42ca2f
+[2025-04-22 22:32:33] [32minfo[39m: [AI] Generated agent reply: [object Object]
+[2025-04-22 22:32:33] [32minfo[39m: [PostMessage] AI assistant responding to chat 01965ec8-5a79-7915-9746-28948e42ca2f
+[2025-04-22 22:32:33] [32minfo[39m: [addMessagesToChat] Saved 1 messages
+[2025-04-22 22:32:33] [32minfo[39m: [addMessagesToChat] Parsed messages: [{"id":"60","role":"agent","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's start fresh and try a different approach. I'm going to provide you with a direct way to get help with your booking issue. You can reply to this message with the following details:\n\n* What are you trying to book (e.g. flight, hotel, package)?\n* What method are you using to try to book it (e.g. our website, mobile app, phone call)?\n* What error message or issue are you seeing (if any)?\n\nIf you'd rather speak with someone directly, you can also contact our support team by phone at [insert phone number] or by email at [insert email]. We're here to help you 24/7.\n\nPlease feel free to provide the details, and I'll do my best to assist you. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:32:33.866Z"}]
+[2025-04-22 22:32:33] [32minfo[39m: [addMessageToChat] Updated messages: [{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"},{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"},{"id":"55","role":"user","content":"Is this working","createdAt":"2025-04-22T20:30:27.657Z"},{"id":"56","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nTo confirm, you were trying to book something, and you're running into an issue. Can you please try one more thing for me? If you click on this link to our booking page [provide link], does it take you to the correct page, or are you still experiencing issues? If you're still having trouble, please let me know what you're seeing on your screen, and I'll do my best to help you troubleshoot. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:30:28.354Z"},{"id":"57","role":"user","content":"Test","createdAt":"2025-04-22T20:31:32.669Z"},{"id":"58","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's try something different. Instead of testing, can you please tell me what you're trying to book? Is it a flight, hotel, or something else? And what method are you using to try to book it (e.g. our website, mobile app, phone call)? The more information you can provide, the better I'll be able to understand your issue and help you find a solution. I'm here to listen and help you get your booking sorted out!","createdAt":"2025-04-22T20:31:33.756Z"},{"id":"59","role":"user","content":"Test hello","createdAt":"2025-04-22T20:32:33.027Z"},{"id":"60","role":"agent","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's start fresh and try a different approach. I'm going to provide you with a direct way to get help with your booking issue. You can reply to this message with the following details:\n\n* What are you trying to book (e.g. flight, hotel, package)?\n* What method are you using to try to book it (e.g. our website, mobile app, phone call)?\n* What error message or issue are you seeing (if any)?\n\nIf you'd rather speak with someone directly, you can also contact our support team by phone at [insert phone number] or by email at [insert email]. We're here to help you 24/7.\n\nPlease feel free to provide the details, and I'll do my best to assist you. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:32:33.866Z"}]
+[2025-04-22 22:32:33] [32minfo[39m: [addMessageToChat] Updated chat: {"id":"01965ec8-5a79-7915-9746-28948e42ca2f","title":"Trouble Booking Vacation","ticketKey":"BSM-8","ticketStatus":"Open","ticketUrl":"https://support-overview.atlassian.net/servicedesk/customer/portal/1/BSM-8","userId":"01965a34-79df-77be-a1aa-393aa8dbaec2","createdAt":"2025-04-22T18:35:10.000Z","updatedAt":"2025-04-22T18:35:10.000Z","messages":[{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"},{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"},{"id":"55","role":"user","content":"Is this working","createdAt":"2025-04-22T20:30:27.657Z"},{"id":"56","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nTo confirm, you were trying to book something, and you're running into an issue. Can you please try one more thing for me? If you click on this link to our booking page [provide link], does it take you to the correct page, or are you still experiencing issues? If you're still having trouble, please let me know what you're seeing on your screen, and I'll do my best to help you troubleshoot. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:30:28.354Z"},{"id":"57","role":"user","content":"Test","createdAt":"2025-04-22T20:31:32.669Z"},{"id":"58","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's try something different. Instead of testing, can you please tell me what you're trying to book? Is it a flight, hotel, or something else? And what method are you using to try to book it (e.g. our website, mobile app, phone call)? The more information you can provide, the better I'll be able to understand your issue and help you find a solution. I'm here to listen and help you get your booking sorted out!","createdAt":"2025-04-22T20:31:33.756Z"},{"id":"59","role":"user","content":"Test hello","createdAt":"2025-04-22T20:32:33.027Z"},{"id":"60","role":"agent","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's start fresh and try a different approach. I'm going to provide you with a direct way to get help with your booking issue. You can reply to this message with the following details:\n\n* What are you trying to book (e.g. flight, hotel, package)?\n* What method are you using to try to book it (e.g. our website, mobile app, phone call)?\n* What error message or issue are you seeing (if any)?\n\nIf you'd rather speak with someone directly, you can also contact our support team by phone at [insert phone number] or by email at [insert email]. We're here to help you 24/7.\n\nPlease feel free to provide the details, and I'll do my best to assist you. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:32:33.866Z"}]}
+[2025-04-22 22:32:49] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:34:40] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:34:48] [32minfo[39m: [PostMessage] Adding message to chat 01965ec8-5a79-7915-9746-28948e42ca2f
+[2025-04-22 22:34:48] [32minfo[39m: [addMessagesToChat] Saved 1 messages
+[2025-04-22 22:34:48] [32minfo[39m: [addMessagesToChat] Parsed messages: [{"id":"61","role":"user","content":"Do you respond better now?","createdAt":"2025-04-22T20:34:48.841Z"}]
+[2025-04-22 22:34:48] [32minfo[39m: [addMessageToChat] Updated messages: [{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"},{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"},{"id":"55","role":"user","content":"Is this working","createdAt":"2025-04-22T20:30:27.657Z"},{"id":"56","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nTo confirm, you were trying to book something, and you're running into an issue. Can you please try one more thing for me? If you click on this link to our booking page [provide link], does it take you to the correct page, or are you still experiencing issues? If you're still having trouble, please let me know what you're seeing on your screen, and I'll do my best to help you troubleshoot. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:30:28.354Z"},{"id":"57","role":"user","content":"Test","createdAt":"2025-04-22T20:31:32.669Z"},{"id":"58","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's try something different. Instead of testing, can you please tell me what you're trying to book? Is it a flight, hotel, or something else? And what method are you using to try to book it (e.g. our website, mobile app, phone call)? The more information you can provide, the better I'll be able to understand your issue and help you find a solution. I'm here to listen and help you get your booking sorted out!","createdAt":"2025-04-22T20:31:33.756Z"},{"id":"59","role":"user","content":"Test hello","createdAt":"2025-04-22T20:32:33.027Z"},{"id":"60","role":"agent","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's start fresh and try a different approach. I'm going to provide you with a direct way to get help with your booking issue. You can reply to this message with the following details:\n\n* What are you trying to book (e.g. flight, hotel, package)?\n* What method are you using to try to book it (e.g. our website, mobile app, phone call)?\n* What error message or issue are you seeing (if any)?\n\nIf you'd rather speak with someone directly, you can also contact our support team by phone at [insert phone number] or by email at [insert email]. We're here to help you 24/7.\n\nPlease feel free to provide the details, and I'll do my best to assist you. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:32:33.866Z"},{"id":"61","role":"user","content":"Do you respond better now?","createdAt":"2025-04-22T20:34:48.841Z"}]
+[2025-04-22 22:34:48] [32minfo[39m: [addMessageToChat] Updated chat: {"id":"01965ec8-5a79-7915-9746-28948e42ca2f","title":"Trouble Booking Vacation","ticketKey":"BSM-8","ticketStatus":"Open","ticketUrl":"https://support-overview.atlassian.net/servicedesk/customer/portal/1/BSM-8","userId":"01965a34-79df-77be-a1aa-393aa8dbaec2","createdAt":"2025-04-22T18:35:10.000Z","updatedAt":"2025-04-22T18:35:10.000Z","messages":[{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"},{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"},{"id":"55","role":"user","content":"Is this working","createdAt":"2025-04-22T20:30:27.657Z"},{"id":"56","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nTo confirm, you were trying to book something, and you're running into an issue. Can you please try one more thing for me? If you click on this link to our booking page [provide link], does it take you to the correct page, or are you still experiencing issues? If you're still having trouble, please let me know what you're seeing on your screen, and I'll do my best to help you troubleshoot. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:30:28.354Z"},{"id":"57","role":"user","content":"Test","createdAt":"2025-04-22T20:31:32.669Z"},{"id":"58","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's try something different. Instead of testing, can you please tell me what you're trying to book? Is it a flight, hotel, or something else? And what method are you using to try to book it (e.g. our website, mobile app, phone call)? The more information you can provide, the better I'll be able to understand your issue and help you find a solution. I'm here to listen and help you get your booking sorted out!","createdAt":"2025-04-22T20:31:33.756Z"},{"id":"59","role":"user","content":"Test hello","createdAt":"2025-04-22T20:32:33.027Z"},{"id":"60","role":"agent","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's start fresh and try a different approach. I'm going to provide you with a direct way to get help with your booking issue. You can reply to this message with the following details:\n\n* What are you trying to book (e.g. flight, hotel, package)?\n* What method are you using to try to book it (e.g. our website, mobile app, phone call)?\n* What error message or issue are you seeing (if any)?\n\nIf you'd rather speak with someone directly, you can also contact our support team by phone at [insert phone number] or by email at [insert email]. We're here to help you 24/7.\n\nPlease feel free to provide the details, and I'll do my best to assist you. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:32:33.866Z"},{"id":"61","role":"user","content":"Do you respond better now?","createdAt":"2025-04-22T20:34:48.841Z"}]}
+[2025-04-22 22:34:48] [32minfo[39m: [PostMessage] Running AI agent to determine response...
+[2025-04-22 22:34:48] [32minfo[39m: [AI] Generating agent response for chat ID: 01965ec8-5a79-7915-9746-28948e42ca2f
+[2025-04-22 22:34:49] [32minfo[39m: [AI] Generated agent reply: [object Object]
+[2025-04-22 22:34:49] [32minfo[39m: [PostMessage] AI assistant responding to chat 01965ec8-5a79-7915-9746-28948e42ca2f
+[2025-04-22 22:34:50] [32minfo[39m: [addMessagesToChat] Saved 1 messages
+[2025-04-22 22:34:50] [32minfo[39m: [addMessagesToChat] Parsed messages: [{"id":"62","role":"agent","content":"It seems like you're asking if I'm responding better now. The answer is yes, I'm responding in a more focused and helpful way. I apologize again for the earlier confusion.\n\nTo move forward, I'd like to help you with your booking issue. You had mentioned earlier that you're having trouble booking, but we didn't get a chance to discuss the details. Can you please tell me what's not working as expected, and I'll do my best to assist you? I'm here to listen and help you resolve the issue.","createdAt":"2025-04-22T20:34:49.948Z"}]
+[2025-04-22 22:34:50] [32minfo[39m: [addMessageToChat] Updated messages: [{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"},{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"},{"id":"55","role":"user","content":"Is this working","createdAt":"2025-04-22T20:30:27.657Z"},{"id":"56","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nTo confirm, you were trying to book something, and you're running into an issue. Can you please try one more thing for me? If you click on this link to our booking page [provide link], does it take you to the correct page, or are you still experiencing issues? If you're still having trouble, please let me know what you're seeing on your screen, and I'll do my best to help you troubleshoot. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:30:28.354Z"},{"id":"57","role":"user","content":"Test","createdAt":"2025-04-22T20:31:32.669Z"},{"id":"58","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's try something different. Instead of testing, can you please tell me what you're trying to book? Is it a flight, hotel, or something else? And what method are you using to try to book it (e.g. our website, mobile app, phone call)? The more information you can provide, the better I'll be able to understand your issue and help you find a solution. I'm here to listen and help you get your booking sorted out!","createdAt":"2025-04-22T20:31:33.756Z"},{"id":"59","role":"user","content":"Test hello","createdAt":"2025-04-22T20:32:33.027Z"},{"id":"60","role":"agent","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's start fresh and try a different approach. I'm going to provide you with a direct way to get help with your booking issue. You can reply to this message with the following details:\n\n* What are you trying to book (e.g. flight, hotel, package)?\n* What method are you using to try to book it (e.g. our website, mobile app, phone call)?\n* What error message or issue are you seeing (if any)?\n\nIf you'd rather speak with someone directly, you can also contact our support team by phone at [insert phone number] or by email at [insert email]. We're here to help you 24/7.\n\nPlease feel free to provide the details, and I'll do my best to assist you. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:32:33.866Z"},{"id":"61","role":"user","content":"Do you respond better now?","createdAt":"2025-04-22T20:34:48.841Z"},{"id":"62","role":"agent","content":"It seems like you're asking if I'm responding better now. The answer is yes, I'm responding in a more focused and helpful way. I apologize again for the earlier confusion.\n\nTo move forward, I'd like to help you with your booking issue. You had mentioned earlier that you're having trouble booking, but we didn't get a chance to discuss the details. Can you please tell me what's not working as expected, and I'll do my best to assist you? I'm here to listen and help you resolve the issue.","createdAt":"2025-04-22T20:34:49.948Z"}]
+[2025-04-22 22:34:50] [32minfo[39m: [addMessageToChat] Updated chat: {"id":"01965ec8-5a79-7915-9746-28948e42ca2f","title":"Trouble Booking Vacation","ticketKey":"BSM-8","ticketStatus":"Open","ticketUrl":"https://support-overview.atlassian.net/servicedesk/customer/portal/1/BSM-8","userId":"01965a34-79df-77be-a1aa-393aa8dbaec2","createdAt":"2025-04-22T18:35:10.000Z","updatedAt":"2025-04-22T18:35:10.000Z","messages":[{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"},{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"},{"id":"55","role":"user","content":"Is this working","createdAt":"2025-04-22T20:30:27.657Z"},{"id":"56","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nTo confirm, you were trying to book something, and you're running into an issue. Can you please try one more thing for me? If you click on this link to our booking page [provide link], does it take you to the correct page, or are you still experiencing issues? If you're still having trouble, please let me know what you're seeing on your screen, and I'll do my best to help you troubleshoot. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:30:28.354Z"},{"id":"57","role":"user","content":"Test","createdAt":"2025-04-22T20:31:32.669Z"},{"id":"58","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's try something different. Instead of testing, can you please tell me what you're trying to book? Is it a flight, hotel, or something else? And what method are you using to try to book it (e.g. our website, mobile app, phone call)? The more information you can provide, the better I'll be able to understand your issue and help you find a solution. I'm here to listen and help you get your booking sorted out!","createdAt":"2025-04-22T20:31:33.756Z"},{"id":"59","role":"user","content":"Test hello","createdAt":"2025-04-22T20:32:33.027Z"},{"id":"60","role":"agent","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's start fresh and try a different approach. I'm going to provide you with a direct way to get help with your booking issue. You can reply to this message with the following details:\n\n* What are you trying to book (e.g. flight, hotel, package)?\n* What method are you using to try to book it (e.g. our website, mobile app, phone call)?\n* What error message or issue are you seeing (if any)?\n\nIf you'd rather speak with someone directly, you can also contact our support team by phone at [insert phone number] or by email at [insert email]. We're here to help you 24/7.\n\nPlease feel free to provide the details, and I'll do my best to assist you. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:32:33.866Z"},{"id":"61","role":"user","content":"Do you respond better now?","createdAt":"2025-04-22T20:34:48.841Z"},{"id":"62","role":"agent","content":"It seems like you're asking if I'm responding better now. The answer is yes, I'm responding in a more focused and helpful way. I apologize again for the earlier confusion.\n\nTo move forward, I'd like to help you with your booking issue. You had mentioned earlier that you're having trouble booking, but we didn't get a chance to discuss the details. Can you please tell me what's not working as expected, and I'll do my best to assist you? I'm here to listen and help you resolve the issue.","createdAt":"2025-04-22T20:34:49.948Z"}]}
+[2025-04-22 22:35:54] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:36:18] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:36:28] [32minfo[39m: [PostMessage] Adding message to chat 01965ec8-5a79-7915-9746-28948e42ca2f
+[2025-04-22 22:36:29] [32minfo[39m: [addMessagesToChat] Saved 1 messages
+[2025-04-22 22:36:29] [32minfo[39m: [addMessagesToChat] Parsed messages: [{"id":"63","role":"user","content":"Lets try again help me with VPN","createdAt":"2025-04-22T20:36:29.422Z"}]
+[2025-04-22 22:36:29] [32minfo[39m: [addMessageToChat] Updated messages: [{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"},{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"},{"id":"55","role":"user","content":"Is this working","createdAt":"2025-04-22T20:30:27.657Z"},{"id":"56","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nTo confirm, you were trying to book something, and you're running into an issue. Can you please try one more thing for me? If you click on this link to our booking page [provide link], does it take you to the correct page, or are you still experiencing issues? If you're still having trouble, please let me know what you're seeing on your screen, and I'll do my best to help you troubleshoot. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:30:28.354Z"},{"id":"57","role":"user","content":"Test","createdAt":"2025-04-22T20:31:32.669Z"},{"id":"58","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's try something different. Instead of testing, can you please tell me what you're trying to book? Is it a flight, hotel, or something else? And what method are you using to try to book it (e.g. our website, mobile app, phone call)? The more information you can provide, the better I'll be able to understand your issue and help you find a solution. I'm here to listen and help you get your booking sorted out!","createdAt":"2025-04-22T20:31:33.756Z"},{"id":"59","role":"user","content":"Test hello","createdAt":"2025-04-22T20:32:33.027Z"},{"id":"60","role":"agent","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's start fresh and try a different approach. I'm going to provide you with a direct way to get help with your booking issue. You can reply to this message with the following details:\n\n* What are you trying to book (e.g. flight, hotel, package)?\n* What method are you using to try to book it (e.g. our website, mobile app, phone call)?\n* What error message or issue are you seeing (if any)?\n\nIf you'd rather speak with someone directly, you can also contact our support team by phone at [insert phone number] or by email at [insert email]. We're here to help you 24/7.\n\nPlease feel free to provide the details, and I'll do my best to assist you. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:32:33.866Z"},{"id":"61","role":"user","content":"Do you respond better now?","createdAt":"2025-04-22T20:34:48.841Z"},{"id":"62","role":"agent","content":"It seems like you're asking if I'm responding better now. The answer is yes, I'm responding in a more focused and helpful way. I apologize again for the earlier confusion.\n\nTo move forward, I'd like to help you with your booking issue. You had mentioned earlier that you're having trouble booking, but we didn't get a chance to discuss the details. Can you please tell me what's not working as expected, and I'll do my best to assist you? I'm here to listen and help you resolve the issue.","createdAt":"2025-04-22T20:34:49.948Z"},{"id":"63","role":"user","content":"Lets try again help me with VPN","createdAt":"2025-04-22T20:36:29.422Z"}]
+[2025-04-22 22:36:29] [32minfo[39m: [addMessageToChat] Updated chat: {"id":"01965ec8-5a79-7915-9746-28948e42ca2f","title":"Trouble Booking Vacation","ticketKey":"BSM-8","ticketStatus":"Open","ticketUrl":"https://support-overview.atlassian.net/servicedesk/customer/portal/1/BSM-8","userId":"01965a34-79df-77be-a1aa-393aa8dbaec2","createdAt":"2025-04-22T18:35:10.000Z","updatedAt":"2025-04-22T18:35:10.000Z","messages":[{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"},{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"},{"id":"55","role":"user","content":"Is this working","createdAt":"2025-04-22T20:30:27.657Z"},{"id":"56","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nTo confirm, you were trying to book something, and you're running into an issue. Can you please try one more thing for me? If you click on this link to our booking page [provide link], does it take you to the correct page, or are you still experiencing issues? If you're still having trouble, please let me know what you're seeing on your screen, and I'll do my best to help you troubleshoot. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:30:28.354Z"},{"id":"57","role":"user","content":"Test","createdAt":"2025-04-22T20:31:32.669Z"},{"id":"58","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's try something different. Instead of testing, can you please tell me what you're trying to book? Is it a flight, hotel, or something else? And what method are you using to try to book it (e.g. our website, mobile app, phone call)? The more information you can provide, the better I'll be able to understand your issue and help you find a solution. I'm here to listen and help you get your booking sorted out!","createdAt":"2025-04-22T20:31:33.756Z"},{"id":"59","role":"user","content":"Test hello","createdAt":"2025-04-22T20:32:33.027Z"},{"id":"60","role":"agent","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's start fresh and try a different approach. I'm going to provide you with a direct way to get help with your booking issue. You can reply to this message with the following details:\n\n* What are you trying to book (e.g. flight, hotel, package)?\n* What method are you using to try to book it (e.g. our website, mobile app, phone call)?\n* What error message or issue are you seeing (if any)?\n\nIf you'd rather speak with someone directly, you can also contact our support team by phone at [insert phone number] or by email at [insert email]. We're here to help you 24/7.\n\nPlease feel free to provide the details, and I'll do my best to assist you. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:32:33.866Z"},{"id":"61","role":"user","content":"Do you respond better now?","createdAt":"2025-04-22T20:34:48.841Z"},{"id":"62","role":"agent","content":"It seems like you're asking if I'm responding better now. The answer is yes, I'm responding in a more focused and helpful way. I apologize again for the earlier confusion.\n\nTo move forward, I'd like to help you with your booking issue. You had mentioned earlier that you're having trouble booking, but we didn't get a chance to discuss the details. Can you please tell me what's not working as expected, and I'll do my best to assist you? I'm here to listen and help you resolve the issue.","createdAt":"2025-04-22T20:34:49.948Z"},{"id":"63","role":"user","content":"Lets try again help me with VPN","createdAt":"2025-04-22T20:36:29.422Z"}]}
+[2025-04-22 22:36:29] [32minfo[39m: [PostMessage] Running AI agent to determine response...
+[2025-04-22 22:36:29] [32minfo[39m: [AI] Generating agent response for chat ID: 01965ec8-5a79-7915-9746-28948e42ca2f
+[2025-04-22 22:36:31] [32minfo[39m: [AI] Generated agent reply: [object Object]
+[2025-04-22 22:36:31] [32minfo[39m: [PostMessage] AI assistant responding to chat 01965ec8-5a79-7915-9746-28948e42ca2f
+[2025-04-22 22:36:31] [32minfo[39m: [addMessagesToChat] Saved 1 messages
+[2025-04-22 22:36:31] [32minfo[39m: [addMessagesToChat] Parsed messages: [{"id":"64","role":"agent","content":"I'm here to help with your VPN issue. To better assist you, could you please provide more details about the problem you're experiencing with your VPN? For example, are you having trouble connecting, or is it not working as expected? What device are you using, and have you made any recent changes to your setup? Let me know, and I'll do my best to help you resolve the issue. Let me know if you need any further assistance.","createdAt":"2025-04-22T20:36:31.688Z"}]
+[2025-04-22 22:36:31] [32minfo[39m: [addMessageToChat] Updated messages: [{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"},{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"},{"id":"55","role":"user","content":"Is this working","createdAt":"2025-04-22T20:30:27.657Z"},{"id":"56","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nTo confirm, you were trying to book something, and you're running into an issue. Can you please try one more thing for me? If you click on this link to our booking page [provide link], does it take you to the correct page, or are you still experiencing issues? If you're still having trouble, please let me know what you're seeing on your screen, and I'll do my best to help you troubleshoot. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:30:28.354Z"},{"id":"57","role":"user","content":"Test","createdAt":"2025-04-22T20:31:32.669Z"},{"id":"58","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's try something different. Instead of testing, can you please tell me what you're trying to book? Is it a flight, hotel, or something else? And what method are you using to try to book it (e.g. our website, mobile app, phone call)? The more information you can provide, the better I'll be able to understand your issue and help you find a solution. I'm here to listen and help you get your booking sorted out!","createdAt":"2025-04-22T20:31:33.756Z"},{"id":"59","role":"user","content":"Test hello","createdAt":"2025-04-22T20:32:33.027Z"},{"id":"60","role":"agent","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's start fresh and try a different approach. I'm going to provide you with a direct way to get help with your booking issue. You can reply to this message with the following details:\n\n* What are you trying to book (e.g. flight, hotel, package)?\n* What method are you using to try to book it (e.g. our website, mobile app, phone call)?\n* What error message or issue are you seeing (if any)?\n\nIf you'd rather speak with someone directly, you can also contact our support team by phone at [insert phone number] or by email at [insert email]. We're here to help you 24/7.\n\nPlease feel free to provide the details, and I'll do my best to assist you. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:32:33.866Z"},{"id":"61","role":"user","content":"Do you respond better now?","createdAt":"2025-04-22T20:34:48.841Z"},{"id":"62","role":"agent","content":"It seems like you're asking if I'm responding better now. The answer is yes, I'm responding in a more focused and helpful way. I apologize again for the earlier confusion.\n\nTo move forward, I'd like to help you with your booking issue. You had mentioned earlier that you're having trouble booking, but we didn't get a chance to discuss the details. Can you please tell me what's not working as expected, and I'll do my best to assist you? I'm here to listen and help you resolve the issue.","createdAt":"2025-04-22T20:34:49.948Z"},{"id":"63","role":"user","content":"Lets try again help me with VPN","createdAt":"2025-04-22T20:36:29.422Z"},{"id":"64","role":"agent","content":"I'm here to help with your VPN issue. To better assist you, could you please provide more details about the problem you're experiencing with your VPN? For example, are you having trouble connecting, or is it not working as expected? What device are you using, and have you made any recent changes to your setup? Let me know, and I'll do my best to help you resolve the issue. Let me know if you need any further assistance.","createdAt":"2025-04-22T20:36:31.688Z"}]
+[2025-04-22 22:36:31] [32minfo[39m: [addMessageToChat] Updated chat: {"id":"01965ec8-5a79-7915-9746-28948e42ca2f","title":"Trouble Booking Vacation","ticketKey":"BSM-8","ticketStatus":"Open","ticketUrl":"https://support-overview.atlassian.net/servicedesk/customer/portal/1/BSM-8","userId":"01965a34-79df-77be-a1aa-393aa8dbaec2","createdAt":"2025-04-22T18:35:10.000Z","updatedAt":"2025-04-22T18:35:10.000Z","messages":[{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"},{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"},{"id":"55","role":"user","content":"Is this working","createdAt":"2025-04-22T20:30:27.657Z"},{"id":"56","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nTo confirm, you were trying to book something, and you're running into an issue. Can you please try one more thing for me? If you click on this link to our booking page [provide link], does it take you to the correct page, or are you still experiencing issues? If you're still having trouble, please let me know what you're seeing on your screen, and I'll do my best to help you troubleshoot. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:30:28.354Z"},{"id":"57","role":"user","content":"Test","createdAt":"2025-04-22T20:31:32.669Z"},{"id":"58","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's try something different. Instead of testing, can you please tell me what you're trying to book? Is it a flight, hotel, or something else? And what method are you using to try to book it (e.g. our website, mobile app, phone call)? The more information you can provide, the better I'll be able to understand your issue and help you find a solution. I'm here to listen and help you get your booking sorted out!","createdAt":"2025-04-22T20:31:33.756Z"},{"id":"59","role":"user","content":"Test hello","createdAt":"2025-04-22T20:32:33.027Z"},{"id":"60","role":"agent","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's start fresh and try a different approach. I'm going to provide you with a direct way to get help with your booking issue. You can reply to this message with the following details:\n\n* What are you trying to book (e.g. flight, hotel, package)?\n* What method are you using to try to book it (e.g. our website, mobile app, phone call)?\n* What error message or issue are you seeing (if any)?\n\nIf you'd rather speak with someone directly, you can also contact our support team by phone at [insert phone number] or by email at [insert email]. We're here to help you 24/7.\n\nPlease feel free to provide the details, and I'll do my best to assist you. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:32:33.866Z"},{"id":"61","role":"user","content":"Do you respond better now?","createdAt":"2025-04-22T20:34:48.841Z"},{"id":"62","role":"agent","content":"It seems like you're asking if I'm responding better now. The answer is yes, I'm responding in a more focused and helpful way. I apologize again for the earlier confusion.\n\nTo move forward, I'd like to help you with your booking issue. You had mentioned earlier that you're having trouble booking, but we didn't get a chance to discuss the details. Can you please tell me what's not working as expected, and I'll do my best to assist you? I'm here to listen and help you resolve the issue.","createdAt":"2025-04-22T20:34:49.948Z"},{"id":"63","role":"user","content":"Lets try again help me with VPN","createdAt":"2025-04-22T20:36:29.422Z"},{"id":"64","role":"agent","content":"I'm here to help with your VPN issue. To better assist you, could you please provide more details about the problem you're experiencing with your VPN? For example, are you having trouble connecting, or is it not working as expected? What device are you using, and have you made any recent changes to your setup? Let me know, and I'll do my best to help you resolve the issue. Let me know if you need any further assistance.","createdAt":"2025-04-22T20:36:31.688Z"}]}
+[2025-04-22 22:36:40] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:36:49] [32minfo[39m: [PostMessage] Adding message to chat 01965ec8-5a79-7915-9746-28948e42ca2f
+[2025-04-22 22:36:49] [32minfo[39m: [addMessagesToChat] Saved 1 messages
+[2025-04-22 22:36:49] [32minfo[39m: [addMessagesToChat] Parsed messages: [{"id":"65","role":"user","content":"How many words should you respond with","createdAt":"2025-04-22T20:36:49.493Z"}]
+[2025-04-22 22:36:49] [32minfo[39m: [addMessageToChat] Updated messages: [{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"},{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"},{"id":"55","role":"user","content":"Is this working","createdAt":"2025-04-22T20:30:27.657Z"},{"id":"56","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nTo confirm, you were trying to book something, and you're running into an issue. Can you please try one more thing for me? If you click on this link to our booking page [provide link], does it take you to the correct page, or are you still experiencing issues? If you're still having trouble, please let me know what you're seeing on your screen, and I'll do my best to help you troubleshoot. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:30:28.354Z"},{"id":"57","role":"user","content":"Test","createdAt":"2025-04-22T20:31:32.669Z"},{"id":"58","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's try something different. Instead of testing, can you please tell me what you're trying to book? Is it a flight, hotel, or something else? And what method are you using to try to book it (e.g. our website, mobile app, phone call)? The more information you can provide, the better I'll be able to understand your issue and help you find a solution. I'm here to listen and help you get your booking sorted out!","createdAt":"2025-04-22T20:31:33.756Z"},{"id":"59","role":"user","content":"Test hello","createdAt":"2025-04-22T20:32:33.027Z"},{"id":"60","role":"agent","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's start fresh and try a different approach. I'm going to provide you with a direct way to get help with your booking issue. You can reply to this message with the following details:\n\n* What are you trying to book (e.g. flight, hotel, package)?\n* What method are you using to try to book it (e.g. our website, mobile app, phone call)?\n* What error message or issue are you seeing (if any)?\n\nIf you'd rather speak with someone directly, you can also contact our support team by phone at [insert phone number] or by email at [insert email]. We're here to help you 24/7.\n\nPlease feel free to provide the details, and I'll do my best to assist you. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:32:33.866Z"},{"id":"61","role":"user","content":"Do you respond better now?","createdAt":"2025-04-22T20:34:48.841Z"},{"id":"62","role":"agent","content":"It seems like you're asking if I'm responding better now. The answer is yes, I'm responding in a more focused and helpful way. I apologize again for the earlier confusion.\n\nTo move forward, I'd like to help you with your booking issue. You had mentioned earlier that you're having trouble booking, but we didn't get a chance to discuss the details. Can you please tell me what's not working as expected, and I'll do my best to assist you? I'm here to listen and help you resolve the issue.","createdAt":"2025-04-22T20:34:49.948Z"},{"id":"63","role":"user","content":"Lets try again help me with VPN","createdAt":"2025-04-22T20:36:29.422Z"},{"id":"64","role":"agent","content":"I'm here to help with your VPN issue. To better assist you, could you please provide more details about the problem you're experiencing with your VPN? For example, are you having trouble connecting, or is it not working as expected? What device are you using, and have you made any recent changes to your setup? Let me know, and I'll do my best to help you resolve the issue. Let me know if you need any further assistance.","createdAt":"2025-04-22T20:36:31.688Z"},{"id":"65","role":"user","content":"How many words should you respond with","createdAt":"2025-04-22T20:36:49.493Z"}]
+[2025-04-22 22:36:49] [32minfo[39m: [addMessageToChat] Updated chat: {"id":"01965ec8-5a79-7915-9746-28948e42ca2f","title":"Trouble Booking Vacation","ticketKey":"BSM-8","ticketStatus":"Open","ticketUrl":"https://support-overview.atlassian.net/servicedesk/customer/portal/1/BSM-8","userId":"01965a34-79df-77be-a1aa-393aa8dbaec2","createdAt":"2025-04-22T18:35:10.000Z","updatedAt":"2025-04-22T18:35:10.000Z","messages":[{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"},{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"},{"id":"55","role":"user","content":"Is this working","createdAt":"2025-04-22T20:30:27.657Z"},{"id":"56","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nTo confirm, you were trying to book something, and you're running into an issue. Can you please try one more thing for me? If you click on this link to our booking page [provide link], does it take you to the correct page, or are you still experiencing issues? If you're still having trouble, please let me know what you're seeing on your screen, and I'll do my best to help you troubleshoot. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:30:28.354Z"},{"id":"57","role":"user","content":"Test","createdAt":"2025-04-22T20:31:32.669Z"},{"id":"58","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's try something different. Instead of testing, can you please tell me what you're trying to book? Is it a flight, hotel, or something else? And what method are you using to try to book it (e.g. our website, mobile app, phone call)? The more information you can provide, the better I'll be able to understand your issue and help you find a solution. I'm here to listen and help you get your booking sorted out!","createdAt":"2025-04-22T20:31:33.756Z"},{"id":"59","role":"user","content":"Test hello","createdAt":"2025-04-22T20:32:33.027Z"},{"id":"60","role":"agent","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's start fresh and try a different approach. I'm going to provide you with a direct way to get help with your booking issue. You can reply to this message with the following details:\n\n* What are you trying to book (e.g. flight, hotel, package)?\n* What method are you using to try to book it (e.g. our website, mobile app, phone call)?\n* What error message or issue are you seeing (if any)?\n\nIf you'd rather speak with someone directly, you can also contact our support team by phone at [insert phone number] or by email at [insert email]. We're here to help you 24/7.\n\nPlease feel free to provide the details, and I'll do my best to assist you. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:32:33.866Z"},{"id":"61","role":"user","content":"Do you respond better now?","createdAt":"2025-04-22T20:34:48.841Z"},{"id":"62","role":"agent","content":"It seems like you're asking if I'm responding better now. The answer is yes, I'm responding in a more focused and helpful way. I apologize again for the earlier confusion.\n\nTo move forward, I'd like to help you with your booking issue. You had mentioned earlier that you're having trouble booking, but we didn't get a chance to discuss the details. Can you please tell me what's not working as expected, and I'll do my best to assist you? I'm here to listen and help you resolve the issue.","createdAt":"2025-04-22T20:34:49.948Z"},{"id":"63","role":"user","content":"Lets try again help me with VPN","createdAt":"2025-04-22T20:36:29.422Z"},{"id":"64","role":"agent","content":"I'm here to help with your VPN issue. To better assist you, could you please provide more details about the problem you're experiencing with your VPN? For example, are you having trouble connecting, or is it not working as expected? What device are you using, and have you made any recent changes to your setup? Let me know, and I'll do my best to help you resolve the issue. Let me know if you need any further assistance.","createdAt":"2025-04-22T20:36:31.688Z"},{"id":"65","role":"user","content":"How many words should you respond with","createdAt":"2025-04-22T20:36:49.493Z"}]}
+[2025-04-22 22:36:49] [32minfo[39m: [PostMessage] Running AI agent to determine response...
+[2025-04-22 22:36:49] [32minfo[39m: [AI] Generating agent response for chat ID: 01965ec8-5a79-7915-9746-28948e42ca2f
+[2025-04-22 22:36:50] [32minfo[39m: [AI] Generated agent reply: [object Object]
+[2025-04-22 22:36:50] [32minfo[39m: [PostMessage] AI assistant responding to chat 01965ec8-5a79-7915-9746-28948e42ca2f
+[2025-04-22 22:36:50] [32minfo[39m: [addMessagesToChat] Saved 1 messages
+[2025-04-22 22:36:50] [32minfo[39m: [addMessagesToChat] Parsed messages: [{"id":"66","role":"agent","content":"You asked how many words I should respond with. I should respond with a maximum of 50 words. I'll keep that in mind for our conversation. Let's get back to your VPN issue. Can you please tell me what specifically is happening when you try to use your VPN? Let me know if you need any further assistance.","createdAt":"2025-04-22T20:36:50.646Z"}]
+[2025-04-22 22:36:50] [32minfo[39m: [addMessageToChat] Updated messages: [{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"},{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"},{"id":"55","role":"user","content":"Is this working","createdAt":"2025-04-22T20:30:27.657Z"},{"id":"56","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nTo confirm, you were trying to book something, and you're running into an issue. Can you please try one more thing for me? If you click on this link to our booking page [provide link], does it take you to the correct page, or are you still experiencing issues? If you're still having trouble, please let me know what you're seeing on your screen, and I'll do my best to help you troubleshoot. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:30:28.354Z"},{"id":"57","role":"user","content":"Test","createdAt":"2025-04-22T20:31:32.669Z"},{"id":"58","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's try something different. Instead of testing, can you please tell me what you're trying to book? Is it a flight, hotel, or something else? And what method are you using to try to book it (e.g. our website, mobile app, phone call)? The more information you can provide, the better I'll be able to understand your issue and help you find a solution. I'm here to listen and help you get your booking sorted out!","createdAt":"2025-04-22T20:31:33.756Z"},{"id":"59","role":"user","content":"Test hello","createdAt":"2025-04-22T20:32:33.027Z"},{"id":"60","role":"agent","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's start fresh and try a different approach. I'm going to provide you with a direct way to get help with your booking issue. You can reply to this message with the following details:\n\n* What are you trying to book (e.g. flight, hotel, package)?\n* What method are you using to try to book it (e.g. our website, mobile app, phone call)?\n* What error message or issue are you seeing (if any)?\n\nIf you'd rather speak with someone directly, you can also contact our support team by phone at [insert phone number] or by email at [insert email]. We're here to help you 24/7.\n\nPlease feel free to provide the details, and I'll do my best to assist you. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:32:33.866Z"},{"id":"61","role":"user","content":"Do you respond better now?","createdAt":"2025-04-22T20:34:48.841Z"},{"id":"62","role":"agent","content":"It seems like you're asking if I'm responding better now. The answer is yes, I'm responding in a more focused and helpful way. I apologize again for the earlier confusion.\n\nTo move forward, I'd like to help you with your booking issue. You had mentioned earlier that you're having trouble booking, but we didn't get a chance to discuss the details. Can you please tell me what's not working as expected, and I'll do my best to assist you? I'm here to listen and help you resolve the issue.","createdAt":"2025-04-22T20:34:49.948Z"},{"id":"63","role":"user","content":"Lets try again help me with VPN","createdAt":"2025-04-22T20:36:29.422Z"},{"id":"64","role":"agent","content":"I'm here to help with your VPN issue. To better assist you, could you please provide more details about the problem you're experiencing with your VPN? For example, are you having trouble connecting, or is it not working as expected? What device are you using, and have you made any recent changes to your setup? Let me know, and I'll do my best to help you resolve the issue. Let me know if you need any further assistance.","createdAt":"2025-04-22T20:36:31.688Z"},{"id":"65","role":"user","content":"How many words should you respond with","createdAt":"2025-04-22T20:36:49.493Z"},{"id":"66","role":"agent","content":"You asked how many words I should respond with. I should respond with a maximum of 50 words. I'll keep that in mind for our conversation. Let's get back to your VPN issue. Can you please tell me what specifically is happening when you try to use your VPN? Let me know if you need any further assistance.","createdAt":"2025-04-22T20:36:50.646Z"}]
+[2025-04-22 22:36:50] [32minfo[39m: [addMessageToChat] Updated chat: {"id":"01965ec8-5a79-7915-9746-28948e42ca2f","title":"Trouble Booking Vacation","ticketKey":"BSM-8","ticketStatus":"Open","ticketUrl":"https://support-overview.atlassian.net/servicedesk/customer/portal/1/BSM-8","userId":"01965a34-79df-77be-a1aa-393aa8dbaec2","createdAt":"2025-04-22T18:35:10.000Z","updatedAt":"2025-04-22T18:35:10.000Z","messages":[{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"},{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"},{"id":"55","role":"user","content":"Is this working","createdAt":"2025-04-22T20:30:27.657Z"},{"id":"56","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nTo confirm, you were trying to book something, and you're running into an issue. Can you please try one more thing for me? If you click on this link to our booking page [provide link], does it take you to the correct page, or are you still experiencing issues? If you're still having trouble, please let me know what you're seeing on your screen, and I'll do my best to help you troubleshoot. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:30:28.354Z"},{"id":"57","role":"user","content":"Test","createdAt":"2025-04-22T20:31:32.669Z"},{"id":"58","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's try something different. Instead of testing, can you please tell me what you're trying to book? Is it a flight, hotel, or something else? And what method are you using to try to book it (e.g. our website, mobile app, phone call)? The more information you can provide, the better I'll be able to understand your issue and help you find a solution. I'm here to listen and help you get your booking sorted out!","createdAt":"2025-04-22T20:31:33.756Z"},{"id":"59","role":"user","content":"Test hello","createdAt":"2025-04-22T20:32:33.027Z"},{"id":"60","role":"agent","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's start fresh and try a different approach. I'm going to provide you with a direct way to get help with your booking issue. You can reply to this message with the following details:\n\n* What are you trying to book (e.g. flight, hotel, package)?\n* What method are you using to try to book it (e.g. our website, mobile app, phone call)?\n* What error message or issue are you seeing (if any)?\n\nIf you'd rather speak with someone directly, you can also contact our support team by phone at [insert phone number] or by email at [insert email]. We're here to help you 24/7.\n\nPlease feel free to provide the details, and I'll do my best to assist you. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:32:33.866Z"},{"id":"61","role":"user","content":"Do you respond better now?","createdAt":"2025-04-22T20:34:48.841Z"},{"id":"62","role":"agent","content":"It seems like you're asking if I'm responding better now. The answer is yes, I'm responding in a more focused and helpful way. I apologize again for the earlier confusion.\n\nTo move forward, I'd like to help you with your booking issue. You had mentioned earlier that you're having trouble booking, but we didn't get a chance to discuss the details. Can you please tell me what's not working as expected, and I'll do my best to assist you? I'm here to listen and help you resolve the issue.","createdAt":"2025-04-22T20:34:49.948Z"},{"id":"63","role":"user","content":"Lets try again help me with VPN","createdAt":"2025-04-22T20:36:29.422Z"},{"id":"64","role":"agent","content":"I'm here to help with your VPN issue. To better assist you, could you please provide more details about the problem you're experiencing with your VPN? For example, are you having trouble connecting, or is it not working as expected? What device are you using, and have you made any recent changes to your setup? Let me know, and I'll do my best to help you resolve the issue. Let me know if you need any further assistance.","createdAt":"2025-04-22T20:36:31.688Z"},{"id":"65","role":"user","content":"How many words should you respond with","createdAt":"2025-04-22T20:36:49.493Z"},{"id":"66","role":"agent","content":"You asked how many words I should respond with. I should respond with a maximum of 50 words. I'll keep that in mind for our conversation. Let's get back to your VPN issue. Can you please tell me what specifically is happening when you try to use your VPN? Let me know if you need any further assistance.","createdAt":"2025-04-22T20:36:50.646Z"}]}
+[2025-04-22 22:37:08] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:37:55] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:37:59] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:38:01] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 22:38:09] [32minfo[39m: [PostMessage] Adding message to chat 01965ec8-5a79-7915-9746-28948e42ca2f
+[2025-04-22 22:38:09] [32minfo[39m: [addMessagesToChat] Saved 1 messages
+[2025-04-22 22:38:09] [32minfo[39m: [addMessagesToChat] Parsed messages: [{"id":"67","role":"user","content":"This is not working","createdAt":"2025-04-22T20:38:09.438Z"}]
+[2025-04-22 22:38:09] [32minfo[39m: [addMessageToChat] Updated messages: [{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"},{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"},{"id":"55","role":"user","content":"Is this working","createdAt":"2025-04-22T20:30:27.657Z"},{"id":"56","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nTo confirm, you were trying to book something, and you're running into an issue. Can you please try one more thing for me? If you click on this link to our booking page [provide link], does it take you to the correct page, or are you still experiencing issues? If you're still having trouble, please let me know what you're seeing on your screen, and I'll do my best to help you troubleshoot. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:30:28.354Z"},{"id":"57","role":"user","content":"Test","createdAt":"2025-04-22T20:31:32.669Z"},{"id":"58","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's try something different. Instead of testing, can you please tell me what you're trying to book? Is it a flight, hotel, or something else? And what method are you using to try to book it (e.g. our website, mobile app, phone call)? The more information you can provide, the better I'll be able to understand your issue and help you find a solution. I'm here to listen and help you get your booking sorted out!","createdAt":"2025-04-22T20:31:33.756Z"},{"id":"59","role":"user","content":"Test hello","createdAt":"2025-04-22T20:32:33.027Z"},{"id":"60","role":"agent","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's start fresh and try a different approach. I'm going to provide you with a direct way to get help with your booking issue. You can reply to this message with the following details:\n\n* What are you trying to book (e.g. flight, hotel, package)?\n* What method are you using to try to book it (e.g. our website, mobile app, phone call)?\n* What error message or issue are you seeing (if any)?\n\nIf you'd rather speak with someone directly, you can also contact our support team by phone at [insert phone number] or by email at [insert email]. We're here to help you 24/7.\n\nPlease feel free to provide the details, and I'll do my best to assist you. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:32:33.866Z"},{"id":"61","role":"user","content":"Do you respond better now?","createdAt":"2025-04-22T20:34:48.841Z"},{"id":"62","role":"agent","content":"It seems like you're asking if I'm responding better now. The answer is yes, I'm responding in a more focused and helpful way. I apologize again for the earlier confusion.\n\nTo move forward, I'd like to help you with your booking issue. You had mentioned earlier that you're having trouble booking, but we didn't get a chance to discuss the details. Can you please tell me what's not working as expected, and I'll do my best to assist you? I'm here to listen and help you resolve the issue.","createdAt":"2025-04-22T20:34:49.948Z"},{"id":"63","role":"user","content":"Lets try again help me with VPN","createdAt":"2025-04-22T20:36:29.422Z"},{"id":"64","role":"agent","content":"I'm here to help with your VPN issue. To better assist you, could you please provide more details about the problem you're experiencing with your VPN? For example, are you having trouble connecting, or is it not working as expected? What device are you using, and have you made any recent changes to your setup? Let me know, and I'll do my best to help you resolve the issue. Let me know if you need any further assistance.","createdAt":"2025-04-22T20:36:31.688Z"},{"id":"65","role":"user","content":"How many words should you respond with","createdAt":"2025-04-22T20:36:49.493Z"},{"id":"66","role":"agent","content":"You asked how many words I should respond with. I should respond with a maximum of 50 words. I'll keep that in mind for our conversation. Let's get back to your VPN issue. Can you please tell me what specifically is happening when you try to use your VPN? Let me know if you need any further assistance.","createdAt":"2025-04-22T20:36:50.646Z"},{"id":"67","role":"user","content":"This is not working","createdAt":"2025-04-22T20:38:09.438Z"}]
+[2025-04-22 22:38:09] [32minfo[39m: [addMessageToChat] Updated chat: {"id":"01965ec8-5a79-7915-9746-28948e42ca2f","title":"Trouble Booking Vacation","ticketKey":"BSM-8","ticketStatus":"Open","ticketUrl":"https://support-overview.atlassian.net/servicedesk/customer/portal/1/BSM-8","userId":"01965a34-79df-77be-a1aa-393aa8dbaec2","createdAt":"2025-04-22T18:35:10.000Z","updatedAt":"2025-04-22T18:35:10.000Z","messages":[{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"},{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"},{"id":"55","role":"user","content":"Is this working","createdAt":"2025-04-22T20:30:27.657Z"},{"id":"56","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nTo confirm, you were trying to book something, and you're running into an issue. Can you please try one more thing for me? If you click on this link to our booking page [provide link], does it take you to the correct page, or are you still experiencing issues? If you're still having trouble, please let me know what you're seeing on your screen, and I'll do my best to help you troubleshoot. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:30:28.354Z"},{"id":"57","role":"user","content":"Test","createdAt":"2025-04-22T20:31:32.669Z"},{"id":"58","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's try something different. Instead of testing, can you please tell me what you're trying to book? Is it a flight, hotel, or something else? And what method are you using to try to book it (e.g. our website, mobile app, phone call)? The more information you can provide, the better I'll be able to understand your issue and help you find a solution. I'm here to listen and help you get your booking sorted out!","createdAt":"2025-04-22T20:31:33.756Z"},{"id":"59","role":"user","content":"Test hello","createdAt":"2025-04-22T20:32:33.027Z"},{"id":"60","role":"agent","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's start fresh and try a different approach. I'm going to provide you with a direct way to get help with your booking issue. You can reply to this message with the following details:\n\n* What are you trying to book (e.g. flight, hotel, package)?\n* What method are you using to try to book it (e.g. our website, mobile app, phone call)?\n* What error message or issue are you seeing (if any)?\n\nIf you'd rather speak with someone directly, you can also contact our support team by phone at [insert phone number] or by email at [insert email]. We're here to help you 24/7.\n\nPlease feel free to provide the details, and I'll do my best to assist you. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:32:33.866Z"},{"id":"61","role":"user","content":"Do you respond better now?","createdAt":"2025-04-22T20:34:48.841Z"},{"id":"62","role":"agent","content":"It seems like you're asking if I'm responding better now. The answer is yes, I'm responding in a more focused and helpful way. I apologize again for the earlier confusion.\n\nTo move forward, I'd like to help you with your booking issue. You had mentioned earlier that you're having trouble booking, but we didn't get a chance to discuss the details. Can you please tell me what's not working as expected, and I'll do my best to assist you? I'm here to listen and help you resolve the issue.","createdAt":"2025-04-22T20:34:49.948Z"},{"id":"63","role":"user","content":"Lets try again help me with VPN","createdAt":"2025-04-22T20:36:29.422Z"},{"id":"64","role":"agent","content":"I'm here to help with your VPN issue. To better assist you, could you please provide more details about the problem you're experiencing with your VPN? For example, are you having trouble connecting, or is it not working as expected? What device are you using, and have you made any recent changes to your setup? Let me know, and I'll do my best to help you resolve the issue. Let me know if you need any further assistance.","createdAt":"2025-04-22T20:36:31.688Z"},{"id":"65","role":"user","content":"How many words should you respond with","createdAt":"2025-04-22T20:36:49.493Z"},{"id":"66","role":"agent","content":"You asked how many words I should respond with. I should respond with a maximum of 50 words. I'll keep that in mind for our conversation. Let's get back to your VPN issue. Can you please tell me what specifically is happening when you try to use your VPN? Let me know if you need any further assistance.","createdAt":"2025-04-22T20:36:50.646Z"},{"id":"67","role":"user","content":"This is not working","createdAt":"2025-04-22T20:38:09.438Z"}]}
+[2025-04-22 22:38:09] [32minfo[39m: [PostMessage] Running AI agent to determine response...
+[2025-04-22 22:38:09] [32minfo[39m: [AI] Generating agent response for chat ID: 01965ec8-5a79-7915-9746-28948e42ca2f
+[2025-04-22 22:38:10] [32minfo[39m: [AI] Generated agent reply: [object Object]
+[2025-04-22 22:38:10] [32minfo[39m: [PostMessage] AI assistant responding to chat 01965ec8-5a79-7915-9746-28948e42ca2f
+[2025-04-22 22:38:10] [32minfo[39m: [addMessagesToChat] Saved 1 messages
+[2025-04-22 22:38:10] [32minfo[39m: [addMessagesToChat] Parsed messages: [{"id":"68","role":"agent","content":"I'm here to help. It seems like you're still having trouble with your VPN. Can you please try restarting your device and then try connecting to the VPN again? If you're still having issues, I can escalate your case to our technical team for further assistance.","createdAt":"2025-04-22T20:38:10.387Z"}]
+[2025-04-22 22:38:10] [32minfo[39m: [addMessageToChat] Updated messages: [{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"},{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"},{"id":"55","role":"user","content":"Is this working","createdAt":"2025-04-22T20:30:27.657Z"},{"id":"56","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nTo confirm, you were trying to book something, and you're running into an issue. Can you please try one more thing for me? If you click on this link to our booking page [provide link], does it take you to the correct page, or are you still experiencing issues? If you're still having trouble, please let me know what you're seeing on your screen, and I'll do my best to help you troubleshoot. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:30:28.354Z"},{"id":"57","role":"user","content":"Test","createdAt":"2025-04-22T20:31:32.669Z"},{"id":"58","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's try something different. Instead of testing, can you please tell me what you're trying to book? Is it a flight, hotel, or something else? And what method are you using to try to book it (e.g. our website, mobile app, phone call)? The more information you can provide, the better I'll be able to understand your issue and help you find a solution. I'm here to listen and help you get your booking sorted out!","createdAt":"2025-04-22T20:31:33.756Z"},{"id":"59","role":"user","content":"Test hello","createdAt":"2025-04-22T20:32:33.027Z"},{"id":"60","role":"agent","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's start fresh and try a different approach. I'm going to provide you with a direct way to get help with your booking issue. You can reply to this message with the following details:\n\n* What are you trying to book (e.g. flight, hotel, package)?\n* What method are you using to try to book it (e.g. our website, mobile app, phone call)?\n* What error message or issue are you seeing (if any)?\n\nIf you'd rather speak with someone directly, you can also contact our support team by phone at [insert phone number] or by email at [insert email]. We're here to help you 24/7.\n\nPlease feel free to provide the details, and I'll do my best to assist you. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:32:33.866Z"},{"id":"61","role":"user","content":"Do you respond better now?","createdAt":"2025-04-22T20:34:48.841Z"},{"id":"62","role":"agent","content":"It seems like you're asking if I'm responding better now. The answer is yes, I'm responding in a more focused and helpful way. I apologize again for the earlier confusion.\n\nTo move forward, I'd like to help you with your booking issue. You had mentioned earlier that you're having trouble booking, but we didn't get a chance to discuss the details. Can you please tell me what's not working as expected, and I'll do my best to assist you? I'm here to listen and help you resolve the issue.","createdAt":"2025-04-22T20:34:49.948Z"},{"id":"63","role":"user","content":"Lets try again help me with VPN","createdAt":"2025-04-22T20:36:29.422Z"},{"id":"64","role":"agent","content":"I'm here to help with your VPN issue. To better assist you, could you please provide more details about the problem you're experiencing with your VPN? For example, are you having trouble connecting, or is it not working as expected? What device are you using, and have you made any recent changes to your setup? Let me know, and I'll do my best to help you resolve the issue. Let me know if you need any further assistance.","createdAt":"2025-04-22T20:36:31.688Z"},{"id":"65","role":"user","content":"How many words should you respond with","createdAt":"2025-04-22T20:36:49.493Z"},{"id":"66","role":"agent","content":"You asked how many words I should respond with. I should respond with a maximum of 50 words. I'll keep that in mind for our conversation. Let's get back to your VPN issue. Can you please tell me what specifically is happening when you try to use your VPN? Let me know if you need any further assistance.","createdAt":"2025-04-22T20:36:50.646Z"},{"id":"67","role":"user","content":"This is not working","createdAt":"2025-04-22T20:38:09.438Z"},{"id":"68","role":"agent","content":"I'm here to help. It seems like you're still having trouble with your VPN. Can you please try restarting your device and then try connecting to the VPN again? If you're still having issues, I can escalate your case to our technical team for further assistance.","createdAt":"2025-04-22T20:38:10.387Z"}]
+[2025-04-22 22:38:10] [32minfo[39m: [addMessageToChat] Updated chat: {"id":"01965ec8-5a79-7915-9746-28948e42ca2f","title":"Trouble Booking Vacation","ticketKey":"BSM-8","ticketStatus":"Open","ticketUrl":"https://support-overview.atlassian.net/servicedesk/customer/portal/1/BSM-8","userId":"01965a34-79df-77be-a1aa-393aa8dbaec2","createdAt":"2025-04-22T18:35:10.000Z","updatedAt":"2025-04-22T18:35:10.000Z","messages":[{"id":"44","role":"user","content":"Hello im having trouble booking","createdAt":"2025-04-22T20:02:01.286Z"},{"id":"45","role":"user","content":"Okey what gives","createdAt":"2025-04-22T20:02:06.891Z"},{"id":"46","role":"user","content":"Nice","createdAt":"2025-04-22T20:02:09.289Z"},{"id":"47","role":"user","content":"Hello","createdAt":"2025-04-22T20:02:38.975Z"},{"id":"48","role":"user","content":"Hello 2","createdAt":"2025-04-22T20:02:40.225Z"},{"id":"49","role":"user","content":"Test 1","createdAt":"2025-04-22T20:05:23.418Z"},{"id":"50","role":"user","content":"Test 2","createdAt":"2025-04-22T20:05:28.427Z"},{"id":"51","role":"user","content":"Nice!","createdAt":"2025-04-22T20:08:44.326Z"},{"id":"52","role":"user","content":"Nice 2","createdAt":"2025-04-22T20:08:52.158Z"},{"id":"53","role":"user","content":"Test","createdAt":"2025-04-22T20:29:52.104Z"},{"id":"54","role":"assistant","content":"It looks like we've had a bit of a bumpy start to our conversation. I'm here to help you with your booking issue, and I apologize if my previous responses didn't quite meet your needs.\n\nTo better assist you, could you please provide more details about the trouble you're experiencing with booking? What specifically is happening when you try to book, and what error messages (if any) are you seeing? I'm here to listen and help you resolve the issue. Let's start fresh and get your booking sorted out!","createdAt":"2025-04-22T20:29:53.092Z"},{"id":"55","role":"user","content":"Is this working","createdAt":"2025-04-22T20:30:27.657Z"},{"id":"56","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nTo confirm, you were trying to book something, and you're running into an issue. Can you please try one more thing for me? If you click on this link to our booking page [provide link], does it take you to the correct page, or are you still experiencing issues? If you're still having trouble, please let me know what you're seeing on your screen, and I'll do my best to help you troubleshoot. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:30:28.354Z"},{"id":"57","role":"user","content":"Test","createdAt":"2025-04-22T20:31:32.669Z"},{"id":"58","role":"assistant","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's try something different. Instead of testing, can you please tell me what you're trying to book? Is it a flight, hotel, or something else? And what method are you using to try to book it (e.g. our website, mobile app, phone call)? The more information you can provide, the better I'll be able to understand your issue and help you find a solution. I'm here to listen and help you get your booking sorted out!","createdAt":"2025-04-22T20:31:33.756Z"},{"id":"59","role":"user","content":"Test hello","createdAt":"2025-04-22T20:32:33.027Z"},{"id":"60","role":"agent","content":"It seems like we're still having a bit of trouble getting our conversation on track. I'm here to help, and I want to make sure I'm doing everything I can to assist you.\n\nLet's start fresh and try a different approach. I'm going to provide you with a direct way to get help with your booking issue. You can reply to this message with the following details:\n\n* What are you trying to book (e.g. flight, hotel, package)?\n* What method are you using to try to book it (e.g. our website, mobile app, phone call)?\n* What error message or issue are you seeing (if any)?\n\nIf you'd rather speak with someone directly, you can also contact our support team by phone at [insert phone number] or by email at [insert email]. We're here to help you 24/7.\n\nPlease feel free to provide the details, and I'll do my best to assist you. I'm here to help you get your booking sorted out!","createdAt":"2025-04-22T20:32:33.866Z"},{"id":"61","role":"user","content":"Do you respond better now?","createdAt":"2025-04-22T20:34:48.841Z"},{"id":"62","role":"agent","content":"It seems like you're asking if I'm responding better now. The answer is yes, I'm responding in a more focused and helpful way. I apologize again for the earlier confusion.\n\nTo move forward, I'd like to help you with your booking issue. You had mentioned earlier that you're having trouble booking, but we didn't get a chance to discuss the details. Can you please tell me what's not working as expected, and I'll do my best to assist you? I'm here to listen and help you resolve the issue.","createdAt":"2025-04-22T20:34:49.948Z"},{"id":"63","role":"user","content":"Lets try again help me with VPN","createdAt":"2025-04-22T20:36:29.422Z"},{"id":"64","role":"agent","content":"I'm here to help with your VPN issue. To better assist you, could you please provide more details about the problem you're experiencing with your VPN? For example, are you having trouble connecting, or is it not working as expected? What device are you using, and have you made any recent changes to your setup? Let me know, and I'll do my best to help you resolve the issue. Let me know if you need any further assistance.","createdAt":"2025-04-22T20:36:31.688Z"},{"id":"65","role":"user","content":"How many words should you respond with","createdAt":"2025-04-22T20:36:49.493Z"},{"id":"66","role":"agent","content":"You asked how many words I should respond with. I should respond with a maximum of 50 words. I'll keep that in mind for our conversation. Let's get back to your VPN issue. Can you please tell me what specifically is happening when you try to use your VPN? Let me know if you need any further assistance.","createdAt":"2025-04-22T20:36:50.646Z"},{"id":"67","role":"user","content":"This is not working","createdAt":"2025-04-22T20:38:09.438Z"},{"id":"68","role":"agent","content":"I'm here to help. It seems like you're still having trouble with your VPN. Can you please try restarting your device and then try connecting to the VPN again? If you're still having issues, I can escalate your case to our technical team for further assistance.","createdAt":"2025-04-22T20:38:10.387Z"}]}
+[2025-04-22 22:39:36] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 22:39:36] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 22:48:35] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 22:48:36] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 22:50:32] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 22:50:33] [32minfo[39m: [getChatsForUser] Fetching chats for user: 01965a34-79df-77be-a1aa-393aa8dbaec2
+[2025-04-22 23:45:38] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 23:45:47] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 23:46:17] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 23:47:58] [32minfo[39m: 🚀 Server running at http://localhost:9999
+[2025-04-22 23:49:19] [32minfo[39m: 🚀 Server running at http://localhost:9999

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1",
+    "name": "Get IT help",
+    "description": "Get assistance for general IT problems and questions."
+  },
+  {
+    "id": "8",
+    "name": "Onboard new employees",
+    "description": "Request access for new employees."
+  },
+  {
+    "id": "6",
+    "name": "Report a system problem",
+    "description": "Let us know if something isn't working properly and we'll aim to get it back up and running quickly."
+  },
+  {
+    "id": "7",
+    "name": "Report broken hardware",
+    "description": "Report hardware that might be faulty or broken e.g. a broken computer screen or a damaged server."
+  },
+  {
+    "id": "3",
+    "name": "Request a new account",
+    "description": "Request a new account for a system."
+  },
+  {
+    "id": "2",
+    "name": "Request admin access",
+    "description": "For example, if you need to administer Jira."
+  },
+  {
+    "id": "9",
+    "name": "Request new hardware",
+    "description": "For example, a new mouse or monitor."
+  },
+  {
+    "id": "4",
+    "name": "Request new software",
+    "description": "If you need a software license, raise a request here."
+  },
+  {
+    "id": "5",
+    "name": "Emailed request",
+    "description": "Request received from your email support channel."
+  }
+]

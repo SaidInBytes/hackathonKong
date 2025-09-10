@@ -1,0 +1,76 @@
+services:
+  kong:
+    image: kong/kong-gateway:3.10
+    ports:
+      - "8000:8000"
+      - "8443:8443"
+    volumes:
+      - ./conf/components/kong/dev.yml:/kong.yml
+    environment:
+      KONG_LOG_LEVEL: warn
+      KONG_PROXY_ACCESS_LOG: /dev/null
+      KONG_ROLE: data_plane
+      KONG_PLUGINS: "bundled,ai-proxy-advanced"
+      KONG_DECLARATIVE_CONFIG: /kong.yml
+      KONG_DATABASE: off
+      KONG_VITALS: off
+      KONG_CLUSTER_MTLS: pki
+      KONG_CLUSTER_CONTROL_PLANE: 2dded2a2df.eu.cp0.konghq.com:443
+      KONG_CLUSTER_SERVER_NAME: 2dded2a2df.eu.cp0.konghq.com
+      KONG_CLUSTER_TELEMETRY_ENDPOINT: 2dded2a2df.eu.tp0.konghq.com:443
+      KONG_CLUSTER_TELEMETRY_SERVER_NAME: 2dded2a2df.eu.tp0.konghq.com
+      KONG_CLUSTER_CERT: |
+        -----BEGIN CERTIFICATE-----
+        MIICIzCCAcigAwIBAgIBATAKBggqhkjOPQQDBDBCMUAwCQYDVQQGEwJFVTAzBgNV
+        BAMeLABrAG8AbgBuAGUAYwB0AC0ASwBvAG4AZwAgAEgAYQBjAGsAYQB0AGgAbwBu
+        MB4XDTI1MDQyMjIzNDU1NVoXDTM1MDQyMjIzNDU1NVowQjFAMAkGA1UEBhMCRVUw
+        MwYDVQQDHiwAawBvAG4AbgBlAGMAdAAtAEsAbwBuAGcAIABIAGEAYwBrAGEAdABo
+        AG8AbjBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABCVclAkc0ieY7re/ymh6KbnO
+        jtjpR8Y/jB42f8ZwbVDJ49Adcv0Ms1dl7G1++wKF6ZfKW8DxwFH36y/+T2VAybij
+        ga4wgaswDAYDVR0TAQH/BAIwADALBgNVHQ8EBAMCAAYwHQYDVR0lBBYwFAYIKwYB
+        BQUHAwEGCCsGAQUFBwMCMBcGCSsGAQQBgjcUAgQKDAhjZXJ0VHlwZTAjBgkrBgEE
+        AYI3FQIEFgQUAQEBAQEBAQEBAQEBAQEBAQEBAQEwHAYJKwYBBAGCNxUHBA8wDQYF
+        KQEBAQECAQoCARQwEwYJKwYBBAGCNxUBBAYCBAAUAAowCgYIKoZIzj0EAwQDSQAw
+        RgIhAO6CchP1Lf86QkjdFmKNsxrn9g8y7vRmzk0NYoeEPmMUAiEAyTW3ul/jF7up
+        P8fcspsjHfPMkFBRQqThDHh6CLewO2Q=
+        -----END CERTIFICATE-----
+      KONG_CLUSTER_CERT_KEY: |
+        -----BEGIN PRIVATE KEY-----
+        MIGTAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBHkwdwIBAQQgpM50Io0EK3QeLABC
+        unlB6HTcpge1KEkdD5X/RNctYqigCgYIKoZIzj0DAQehRANCAAQlXJQJHNInmO63
+        v8poeim5zo7Y6UfGP4weNn/GcG1QyePQHXL9DLNXZextfvsChemXylvA8cBR9+sv
+        /k9lQMm4
+        -----END PRIVATE KEY-----
+      KONG_LUA_SSL_TRUSTED_CERTIFICATE: system
+      KONG_KONNECT_MODE: on
+      KONG_CLUSTER_DP_LABELS: "created-by:quickstart,type:docker-linuxdockerOS"
+
+  backend:
+    build:
+      context: .
+      dockerfile: apps/backend/Dockerfile
+    container_name: backend
+    ports:
+      - "3001:3001"
+    env_file:
+      - apps/backend/.env.prod
+    networks:
+      - kong-hackathon-net
+
+  web:
+    build:
+      context: .
+      dockerfile: apps/web/Dockerfile
+    container_name: web
+    ports:
+      - "3000:3000"
+    env_file:
+      - apps/web/.env
+    depends_on:
+      - backend
+    networks:
+      - kong-hackathon-net
+
+networks:
+  kong-hackathon-net:
+    driver: bridge
